@@ -20,3 +20,7 @@ Open `index.html` directly, or serve the folder:
 - `styles.css` — styling
 - `main.js` — nav, mobile menu, scroll reveal, cursor, particles
 - `images/` — project images + favicon
+
+## Google Sites
+- Whole site in one box: embed `https://alemzhan-a.github.io/ixlab_website/` (embed mode activates automatically inside an iframe).
+- One block per section, so the Google Sites page scrolls natively: see `embed/GOOGLE_SITES.md`.
