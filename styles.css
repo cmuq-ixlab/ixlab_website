@@ -620,3 +620,33 @@ section.block > .container { position: relative; z-index: 1; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .hero canvas { display: none; }
 }
+
+/* ── Embed mode (inside an iframe / ?embed=1) ─────────────────
+   Designed for a fixed-height box such as a Google Sites embed:
+   no full-viewport hero, no particle canvas, no custom cursor,
+   no per-frame shimmer repaint, tighter section spacing. */
+html.embed .hero { min-height: 0; padding: 4.5rem 0 3rem; }
+html.embed .hero .container { padding-top: 2rem; padding-bottom: 2rem; }
+html.embed .hero h1 span { font-size: clamp(3.5rem, 11vw, 7.5rem); }
+html.embed .hero-eyebrow { margin-bottom: 1.5rem; }
+html.embed .hero-sub { margin-bottom: 2rem; }
+html.embed .hero-actions { margin-bottom: 2.5rem; }
+html.embed .hero canvas, html.embed .scroll-cue, html.embed .hero .noise,
+html.embed .custom-cursor, html.embed .custom-cursor-ring { display: none !important; }
+html.embed .hero .enter { animation-delay: calc(var(--d, 0s) * .4); }
+html.embed .shimmer-text {
+  animation: none;
+  background: linear-gradient(90deg, #1a1a1a, #c41230 55%, #1a1a1a);
+  background-size: 100% auto;
+  -webkit-background-clip: text; background-clip: text;
+}
+html.embed section.block { padding: 4.5rem 0; }
+html.embed .section-head { margin-bottom: 2.5rem; }
+html.embed .section-head h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
+html.embed .nav { padding: .75rem 0; }
+html.embed .nav.scrolled { padding: .6rem 0; }
+html.embed .glow { display: none; }
+html.embed .contact-grid { margin-bottom: 3rem; }
+html.embed .footer .copy { margin-top: 2rem; }
+html.embed .reveal { transition-duration: .5s; transition-delay: calc(var(--d, 0s) * .5); }
+html.embed .project:hover { transform: none; }

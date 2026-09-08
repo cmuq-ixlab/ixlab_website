@@ -3,8 +3,9 @@
 (function () {
   'use strict';
 
+  var embed = document.documentElement.classList.contains('embed');
   var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var finePointer = window.matchMedia('(pointer: fine)').matches;
+  var finePointer = window.matchMedia('(pointer: fine)').matches && !embed;
 
   /* ── Nav: scrolled state (passive, rAF-throttled) ─────────── */
   var nav = document.getElementById('nav');
@@ -81,7 +82,7 @@
   //   - caps the canvas resolution (DPR ≤ 1.5)
   //   - uses squared distances (no sqrt) in the hot loop
   var canvas = document.getElementById('particles');
-  if (canvas && !reducedMotion) {
+  if (canvas && !reducedMotion && !embed) {
     var ctx = canvas.getContext('2d', { alpha: true });
     var particles = [];
     var W = 0, H = 0, dpr = 1;
