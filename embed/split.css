@@ -10,4 +10,3 @@ section.block { padding: 3.5rem 0 !important; }
 .hero canvas, .hero .noise, .glow, .custom-cursor, .custom-cursor-ring { display: none !important; }
 .shimmer-text { animation: none; background: linear-gradient(90deg,#1a1a1a,#c41230 55%,#1a1a1a); background-size: 100% auto; -webkit-background-clip: text; background-clip: text; }
 .section-head { margin-bottom: 2.5rem; }
-.contact-grid { margin-bottom: 3rem; }
