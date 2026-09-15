@@ -5,7 +5,7 @@ body { overflow-x: hidden; }
 .hero .enter { animation: none; }
 .hero { min-height: 0 !important; }
 .hero > .container { padding-top: 3rem !important; padding-bottom: 2.5rem !important; }
-.hero h1 span { font-size: clamp(4rem, 11vw, 8rem); }
+.hero h1 span { font-size: clamp(3.5rem, 9vw, 7rem); }
 section.block { padding: 3.5rem 0 !important; }
 .hero canvas, .hero .noise, .glow, .custom-cursor, .custom-cursor-ring { display: none !important; }
 .shimmer-text { animation: none; background: linear-gradient(90deg,#1a1a1a,#c41230 55%,#1a1a1a); background-size: 100% auto; -webkit-background-clip: text; background-clip: text; }

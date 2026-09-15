@@ -3,12 +3,12 @@ Add these in order on one Google Sites page. For each: **Insert → Embed → Em
 Alternatively use **Insert → Embed → By URL** with the URL shown.
 Heights were measured at 1370px width. If a section shows an inner scrollbar, drag the block a little taller.
 
-## Hero  (height ≈ 620px)
+## Hero  (height ≈ 690px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/hero.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:620px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Hero"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:690px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Hero"></iframe>
 ```
 
 ## About / Team  (height ≈ 1040px)
