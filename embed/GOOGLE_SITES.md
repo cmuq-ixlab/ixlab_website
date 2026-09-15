@@ -35,12 +35,12 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/students.html`
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1200px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Students in Action"></iframe>
 ```
 
-## Projects  (height ≈ 3300px)
+## Projects  (height ≈ 2300px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/projects.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/projects.html" style="width:100%;height:3300px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Projects"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/projects.html" style="width:100%;height:2300px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Projects"></iframe>
 ```
 
 ## Contact  (height ≈ 620px)
