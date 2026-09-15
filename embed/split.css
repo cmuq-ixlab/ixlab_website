@@ -3,16 +3,11 @@ html, body { background: transparent; }
 body { overflow: hidden; }
 .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 .hero .enter { animation: none; }
-.hero, section.block { padding: 3.5rem 0 !important; min-height: 0 !important; }
-.hero .container { padding: 0 1.5rem; }
-.hero h1 span { font-size: clamp(3.5rem, 11vw, 7.5rem); }
-.hero-eyebrow { margin-bottom: 1.5rem; }
-.hero-sub { margin-bottom: 2rem; }
-.hero-actions { margin-bottom: 2.5rem; }
-.hero canvas, .scroll-cue, .hero .noise, .glow, .custom-cursor, .custom-cursor-ring { display: none !important; }
+.hero { min-height: 0 !important; }
+.hero > .container { padding-top: 3rem !important; padding-bottom: 2.5rem !important; }
+.hero h1 span { font-size: clamp(4rem, 11vw, 8rem); }
+section.block { padding: 3.5rem 0 !important; }
+.hero canvas, .hero .noise, .glow, .custom-cursor, .custom-cursor-ring { display: none !important; }
 .shimmer-text { animation: none; background: linear-gradient(90deg,#1a1a1a,#c41230 55%,#1a1a1a); background-size: 100% auto; -webkit-background-clip: text; background-clip: text; }
 .section-head { margin-bottom: 2.5rem; }
-.section-head h2 { font-size: clamp(2rem, 4vw, 3.25rem); }
 .contact-grid { margin-bottom: 3rem; }
-.footer .copy { margin-top: 2rem; }
-.project:hover { transform: none; }

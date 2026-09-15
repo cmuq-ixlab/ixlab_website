@@ -3,12 +3,12 @@ Add these in order on one Google Sites page. For each: **Insert → Embed → Em
 Alternatively use **Insert → Embed → By URL** with the URL shown.
 Heights were measured at 1370px width. If a section shows an inner scrollbar, drag the block a little taller.
 
-## Hero  (height ≈ 640px)
+## Hero  (height ≈ 940px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/hero.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:640px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Hero"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:620px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Hero"></iframe>
 ```
 
 ## About / Team  (height ≈ 1050px)
@@ -16,7 +16,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/hero.html`
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/about.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1050px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — About / Team"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1040px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — About / Team"></iframe>
 ```
 
 ## Focus Areas  (height ≈ 1010px)
@@ -24,7 +24,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/about.html`
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/focus.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/focus.html" style="width:100%;height:1010px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Focus Areas"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/focus.html" style="width:100%;height:1020px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Focus Areas"></iframe>
 ```
 
 ## Students in Action  (height ≈ 1340px)
@@ -32,7 +32,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/focus.html`
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/students.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1340px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Students in Action"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1200px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Students in Action"></iframe>
 ```
 
 ## Projects  (height ≈ 3000px)
@@ -40,7 +40,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/students.html`
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/projects.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/projects.html" style="width:100%;height:3000px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Projects"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/projects.html" style="width:100%;height:3300px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Projects"></iframe>
 ```
 
 ## Contact + Footer  (height ≈ 1040px)
@@ -48,7 +48,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/projects.html`
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/contact.html`
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/contact.html" style="width:100%;height:1040px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Contact + Footer"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/contact.html" style="width:100%;height:940px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Contact + Footer"></iframe>
 ```
 
 ## Notes
