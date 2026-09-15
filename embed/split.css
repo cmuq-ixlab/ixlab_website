@@ -1,6 +1,6 @@
 /* Per-section embed pages (embed/*.html). No nav, no JS, no reveal delays. */
 html, body { background: transparent; }
-body { overflow: hidden; }
+body { overflow-x: hidden; }
 .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 .hero .enter { animation: none; }
 .hero { min-height: 0 !important; }
