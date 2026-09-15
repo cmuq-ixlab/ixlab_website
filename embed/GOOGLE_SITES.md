@@ -3,7 +3,7 @@ Add these in order on one Google Sites page. For each: **Insert → Embed → Em
 Alternatively use **Insert → Embed → By URL** with the URL shown.
 Heights were measured at 1370px width. If a section shows an inner scrollbar, drag the block a little taller.
 
-## Hero  (height ≈ 940px)
+## Hero  (height ≈ 620px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/hero.html`
 
@@ -11,7 +11,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/hero.html`
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:620px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Hero"></iframe>
 ```
 
-## About / Team  (height ≈ 1050px)
+## About / Team  (height ≈ 1040px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/about.html`
 
@@ -19,7 +19,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/about.html`
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1040px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — About / Team"></iframe>
 ```
 
-## Focus Areas  (height ≈ 1010px)
+## Focus Areas  (height ≈ 1020px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/focus.html`
 
@@ -27,7 +27,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/focus.html`
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/focus.html" style="width:100%;height:1020px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Focus Areas"></iframe>
 ```
 
-## Students in Action  (height ≈ 1340px)
+## Students in Action  (height ≈ 1200px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/students.html`
 
@@ -35,7 +35,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/students.html`
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1200px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Students in Action"></iframe>
 ```
 
-## Projects  (height ≈ 3000px)
+## Projects  (height ≈ 3300px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/projects.html`
 
@@ -43,7 +43,7 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/projects.html`
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/projects.html" style="width:100%;height:3300px;border:0;display:block" scrolling="no" loading="lazy" title="iXLab — Projects"></iframe>
 ```
 
-## Contact + Footer  (height ≈ 1040px)
+## Contact + Footer  (height ≈ 940px)
 
 URL: `https://alemzhan-a.github.io/ixlab_website/embed/contact.html`
 
@@ -53,6 +53,6 @@ URL: `https://alemzhan-a.github.io/ixlab_website/embed/contact.html`
 
 ## Notes
 
-- The hero buttons open the full site (`../index.html`) in the top window because sections are separate iframes and cannot scroll each other. To point them at your Google Sites pages instead, edit the two `href` values in `embed/hero.html`.
+- The hero buttons open the full site in the top window because sections are separate iframes and cannot scroll each other. To point them at your Google Sites pages instead, edit the two `href` values in `embed/hero.html`.
 - The site nav bar is intentionally left out. Use Google Sites' own navigation.
 - Edit `embed/split.css` to tweak spacing for the embedded versions only. `styles.css` is shared with the full site.
