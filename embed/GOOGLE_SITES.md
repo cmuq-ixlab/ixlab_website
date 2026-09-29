@@ -155,30 +155,30 @@ Immersive Intelligence
 
 ### Students in action — 4 blocks
 
-Height: **230px** each.
+Height: **340px** each.
 
 Explore
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-1.html" style="width:100%;height:230px;border:0;display:block" loading="lazy" title="iXLab — Explore"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-1.html" style="width:100%;height:340px;border:0;display:block" loading="lazy" title="iXLab — Explore"></iframe>
 ```
 
 Build
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-2.html" style="width:100%;height:230px;border:0;display:block" loading="lazy" title="iXLab — Build"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-2.html" style="width:100%;height:340px;border:0;display:block" loading="lazy" title="iXLab — Build"></iframe>
 ```
 
 Collaborate
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-3.html" style="width:100%;height:230px;border:0;display:block" loading="lazy" title="iXLab — Collaborate"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-3.html" style="width:100%;height:340px;border:0;display:block" loading="lazy" title="iXLab — Collaborate"></iframe>
 ```
 
 Transform
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-4.html" style="width:100%;height:230px;border:0;display:block" loading="lazy" title="iXLab — Transform"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/student-4.html" style="width:100%;height:340px;border:0;display:block" loading="lazy" title="iXLab — Transform"></iframe>
 ```
 
 ### Projects — 6 blocks, three across, two rows

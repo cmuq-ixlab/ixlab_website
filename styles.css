@@ -326,15 +326,14 @@ section.block > .container { position: relative; z-index: 1; }
 .domain-desc { color: var(--muted); line-height: 1.65; margin-bottom: 1.1rem; }
 
 .domain-links { list-style: none; margin: 0 0 1.1rem; padding: 0; display: flex; flex-direction: column; }
-.domain-links a {
+.domain-links li {
   display: flex; align-items: center; gap: .8rem;
   padding: .55rem 0; border-top: 1px solid var(--line);
-  font-weight: 500; transition: color .2s, padding-left .2s;
+  font-weight: 500;
 }
-.domain-links li:last-child a { border-bottom: 1px solid var(--line); }
-.domain-links a:hover { color: var(--red); padding-left: .4rem; }
+.domain-links li:last-child { border-bottom: 1px solid var(--line); }
 .pidx { font-family: var(--mono); font-size: .72rem; color: var(--faint); }
-.domain-links a:hover .pidx { color: var(--red); }
+
 
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; }
 
@@ -343,16 +342,33 @@ section.block > .container { position: relative; z-index: 1; }
 .action > .bg.grid-overlay { opacity: .35; }
 .action .glow { top: 30%; left: -150px; width: 400px; height: 400px; }
 
-.verbs { display: grid; gap: 1.25rem; }
+.verbs { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); }
 @media (min-width: 768px) { .verbs { grid-template-columns: 1fr 1fr; } }
-.verb-card { position: relative; padding: 2rem; background: #fff; border: 1px solid var(--line); border-radius: var(--r); }
-.verb-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
-.verb-top h3 { font-weight: 700; font-size: 2rem; letter-spacing: -.03em; line-height: 1; }
-.verb-top .metric { text-align: right; flex-shrink: 0; }
-.verb-top .v { font-weight: 700; font-size: 1.1rem; color: var(--red); letter-spacing: -.02em; }
-.verb-top .lbl { font-size: .75rem; color: var(--faint); }
-.verb-head { font-weight: 600; font-size: 1.05rem; margin-bottom: .5rem; }
-.verb-card p { color: var(--muted); font-size: .95rem; line-height: 1.6; max-width: 52ch; }
+.verb-card {
+  background: #fff; padding: 2.75rem 2.5rem;
+  display: grid; grid-template-columns: 1fr auto; gap: 0 1.5rem; align-content: start;
+}
+.verb-num { font-family: var(--mono); font-size: .8rem; color: var(--faint); }
+.verb-metric { text-align: right; }
+.verb-metric b { display: block; font-size: 1.45rem; font-weight: 700; color: var(--red); letter-spacing: -.025em; line-height: 1.05; }
+.verb-metric span {
+  display: block; font-family: var(--mono); font-size: .66rem;
+  letter-spacing: .13em; text-transform: uppercase; color: var(--faint); margin-top: .15rem;
+}
+.verb-card h3 {
+  grid-column: 1 / -1;
+  font-size: clamp(2.4rem, 5.2vw, 4.25rem);
+  font-weight: 700; text-transform: uppercase;
+  letter-spacing: -.035em; line-height: .95;
+  margin: 1.75rem 0 1.5rem;
+}
+.verb-head { grid-column: 1 / -1; font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; }
+.verb-desc {
+  grid-column: 1 / -1; position: relative;
+  margin-top: 1.1rem; padding-top: 1.1rem;
+  color: var(--muted); font-size: .95rem; line-height: 1.65; max-width: 52ch;
+}
+.verb-desc::before { content: ""; position: absolute; top: 0; left: 0; width: 2.75rem; height: 1px; background: rgba(196, 18, 48, .55); }
 
 .mission {
   position: relative; margin-top: 1.25rem; padding: 3rem 2rem;
@@ -455,7 +471,7 @@ html.embed .reveal { transition-duration: .4s; }
   .section-head .cols { gap: 1rem; }
 
   .card { padding: 1.25rem; }
-  .two-col, .domains, .verbs, .project-grid { gap: .75rem; }
+  .two-col, .domains, .project-grid { gap: .75rem; }
 
   .team-list > div { padding: .55rem 0; }
   .team-list .name { font-size: .92rem; }
@@ -473,10 +489,9 @@ html.embed .reveal { transition-duration: .4s; }
   .domain h3 { font-size: 1.2rem; }
   .domain-body p { font-size: .9rem; line-height: 1.55; margin-bottom: .85rem; }
 
-  .verb-card { padding: 1.25rem; }
-  .verb-top { margin-bottom: .85rem; }
-  .verb-top h3 { font-size: 1.5rem; }
-  .verb-card p { font-size: .88rem; line-height: 1.5; }
+  .verb-card { padding: 1.5rem 1.25rem; }
+  .verb-card h3 { font-size: clamp(2rem, 11vw, 3rem); margin: 1.1rem 0 1rem; }
+  .verb-desc { font-size: .9rem; line-height: 1.55; }
   .mission { padding: 2rem 1.25rem; }
   .mission blockquote { font-size: 1.15rem; margin-bottom: .85rem; }
 
