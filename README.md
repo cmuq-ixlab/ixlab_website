@@ -23,28 +23,20 @@ Open `index.html` directly, or serve the folder:
 
 ## Structure
 
-- `index.html` — the one-page site
-- `projects/*.html` — a detail page per project, linked from each card
-- `styles.css`, `main.js` — shared
-- `embed/` — Google Sites builds (see `embed/GOOGLE_SITES.md`)
+- `index.html` — masthead, domains, project index, how we work, people, contact
+- `projects/*.html` — a page per project
+- `styles.css` (~13KB), `main.js` (~0.5KB)
+- `embed/` — Google Sites builds, see `embed/GOOGLE_SITES.md`
 - `sitemap.xml`, `robots.txt`
 
-## Practices applied
+## Design notes
 
-- **Accessibility** — skip link, one `h1` per page, landmarks, visible focus rings,
-  `aria-pressed` on the filters, a live region announcing filter results, and body text
-  contrast raised to meet WCAG AA (the old grey was 3.5:1 against white, below the 4.5:1 minimum).
-- **Progressive enhancement** — the project filter bar ships hidden and is revealed by
-  JavaScript, so every project stays visible when scripts do not run.
-- **SEO** — canonical URLs, Open Graph and Twitter cards with a generated 1200x630 cover,
-  JSON-LD for the organisation, the project list, and each project, plus a sitemap.
-- **Performance** — no blocking scripts, explicit image dimensions to avoid layout shift,
-  lazy loading below the fold, `fetchpriority` on hero art, and no CSS blur filters.
+The page is an index, not a landing page. Structure comes from type scale and space.
+Rules appear only where they separate list rows. Removed along the way: the particle
+canvas, custom cursor, scroll-reveal animations, gradient borders, glow layers, the
+grid overlay, pill tags, bordered stat tiles and every card wrapper. The markup went
+from roughly a hundred divs to fourteen.
 
-## Google Sites
-
-Three ways to publish it, in `embed/GOOGLE_SITES.md`:
-
-1. One embed of the whole site. Embed mode turns on automatically inside an iframe.
-2. Six section blocks. Simple, but each scrolls internally on a phone.
-3. Twenty-two card blocks. No internal scrolling on any device.
+Projects are a numbered index with square duotone thumbnails rather than a card grid,
+which is how research labs actually present work. Domains list the projects that belong
+to them, so the "intelligence graph" headline is literally true.
