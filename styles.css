@@ -188,12 +188,6 @@ section.block > .container { position: relative; z-index: 1; }
 }
 .hero > .container { position: relative; z-index: 1; padding-top: 7.5rem; padding-bottom: 6rem; }
 
-.hero-eyebrow {
-  display: inline-flex; align-items: center; gap: .75rem;
-  font-family: var(--mono); font-size: 11px; letter-spacing: .14em;
-  text-transform: uppercase; color: var(--faint);
-  margin-bottom: 2.25rem;
-}
 .dot {
   width: 6px; height: 6px; border-radius: 50%; background: var(--red);
   display: inline-block; flex-shrink: 0;
@@ -502,7 +496,6 @@ html.embed .reveal { transition-duration: .4s; }
   .contact-lines > div { padding: .6rem 0; }
 
   .hero > .container { padding-top: 6rem; padding-bottom: 4rem; }
-  .hero-eyebrow { margin-bottom: 1.5rem; font-size: 10px; letter-spacing: .1em; }
   .hero h1 { font-size: clamp(3.25rem, 19vw, 5rem); margin-bottom: 1.25rem; }
   .hero-tagline { font-size: .95rem; gap: .6rem; }
   .hero-tagline .rule { width: 1.5rem; }
@@ -540,11 +533,6 @@ html.embed .reveal { transition-duration: .4s; }
 .assist-grid > div { display: flex; align-items: center; gap: .6rem; }
 
 
-/* ── Cards link to their project page ──────── */
-.project h3 a { color: inherit; }
-.project h3 a::after { content: ""; position: absolute; inset: 0; z-index: 2; border-radius: var(--r); }
-.project:focus-within { outline: 2px solid var(--red); outline-offset: 3px; }
-.project h3 a:focus-visible { outline: none; }
 
 /* ── Project detail pages ──────────────────── */
 body.detail { background: #fff; }
@@ -614,4 +602,4 @@ body.detail { background: #fff; }
   .domain .tags       { grid-area: 4 / 1 / 5 / 2; align-self: start; }
   .domain .domain-links { grid-area: 3 / 2 / 5 / 3; margin: 0; }
 }
-.hero h1 .word { color: var(--ink); }
+.hero h1 .word { color: var(--red); }
