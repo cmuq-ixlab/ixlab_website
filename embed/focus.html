@@ -3,64 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>iX Lab — Domains</title>
+<title>iXLab — Focus Areas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
 <link rel="stylesheet" href="split.css">
 </head>
 <body>
 <main>
-<section id="focus" class="sec">
+<section id="focus" class="block focus">
+      <div class="bg"></div>
+      <div class="bg grid-overlay"></div>
+      <div class="glow"></div>
       <div class="container">
-        <h2><span>01</span> Emerging technologies at the frontier</h2>
-        <p class="lede">We operate at the nexus of four critical domains — each a vector of
-          transformation where research-grade innovation meets deployable, real-world value.</p>
+        <div class="section-head reveal">
+          <div class="label">Technology domains</div>
+          <div class="cols">
+            <h2>Emerging Technologies<br>at the Frontier</h2>
+            <p>We operate at the nexus of four critical domains — each a <strong>vector of transformation</strong> where research-grade innovation meets deployable, real-world value.</p>
+          </div>
+        </div>
+
         <ol class="domains">
-        <li>
-          <p class="n">01</p>
-          <div>
-            <h3>Digital Human</h3>
-            <p class="sub">Synthetic intelligence, human interface</p>
-            <p>Neural architectures that embody human-like personas — digital entities capable of nuanced, context-aware engagement across domains.</p>
-            <p class="meta">Projects: <a href="https://alemzhan-a.github.io/ixlab_website/projects/digital-ambassadors.html" target="_top">Digital Ambassadors</a></p>
-            <p class="meta">Conversational AI, avatar synthesis, natural language</p>
-          </div>
-        </li>
-        <li>
-          <p class="n">02</p>
-          <div>
-            <h3>Synergistic Intelligence</h3>
-            <p class="sub">Autonomous systems, multi-agent orchestration</p>
-            <p>Self-directed AI systems that reason, plan, and execute complex workflows — operating at the intersection of intelligence and autonomy.</p>
-            <p class="meta">Projects: <a href="https://alemzhan-a.github.io/ixlab_website/projects/ix-consulting-platform.html" target="_top">iX Consulting Platform</a></p>
-            <p class="meta">Multi-agent systems, autonomous workflows, business intelligence</p>
-          </div>
-        </li>
-        <li>
-          <p class="n">03</p>
-          <div>
-            <h3>Robo Ventures</h3>
-            <p class="sub">Physical intelligence, connected hardware</p>
-            <p>Intelligent machines that navigate, perceive, and interact with the physical world — bridging digital cognition with kinetic reality.</p>
-            <p class="meta">Projects: <a href="https://alemzhan-a.github.io/ixlab_website/projects/apex-autonomous-search-unit.html" target="_top">Apex — Autonomous Search Unit</a>, <a href="https://alemzhan-a.github.io/ixlab_website/projects/neural-play-hri-gaming-system.html" target="_top">Neural Play — HRI Gaming System</a>, <a href="https://alemzhan-a.github.io/ixlab_website/projects/bb2-spatial-intelligence-platform.html" target="_top">BB2 — Spatial Intelligence Platform</a></p>
-            <p class="meta">ROS, LiDAR, computer vision, edge compute</p>
-          </div>
-        </li>
-        <li>
-          <p class="n">04</p>
-          <div>
-            <h3>Immersive Intelligence</h3>
-            <p class="sub">Spatial computing, digital presence</p>
-            <p>Immersive environments that dissolve the boundary between digital and physical — where spatial storytelling becomes sensory reality.</p>
-            <p class="meta">Projects: <a href="https://alemzhan-a.github.io/ixlab_website/projects/immersive-spatial-art.html" target="_top">Immersive Spatial Art</a></p>
-            <p class="meta">Virtual reality, generative art, spatial computing</p>
-          </div>
-        </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">01</span></div>
+            <div class="domain-main">
+              <p class="sub">Synthetic intelligence, human interface</p>
+              <h3>Digital Human</h3>
+              <p class="domain-desc">Neural architectures that embody human-like personas — digital entities capable of nuanced, context-aware engagement across domains.</p>
+              <ul class="domain-links">
+                <li><a href="https://alemzhan-a.github.io/ixlab_website/projects/digital-ambassadors.html" target="_top"><span class="pidx">001</span>Digital Ambassadors</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">Conversational AI</span><span class="tech-tag">Avatar synthesis</span><span class="tech-tag">NLP</span></div>
+            </div>
+          </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">02</span></div>
+            <div class="domain-main">
+              <p class="sub">Autonomous systems, multi-agent orchestration</p>
+              <h3>Synergistic Intelligence</h3>
+              <p class="domain-desc">Self-directed AI systems that reason, plan, and execute complex workflows — operating at the intersection of intelligence and autonomy.</p>
+              <ul class="domain-links">
+                <li><a href="https://alemzhan-a.github.io/ixlab_website/projects/ix-consulting-platform.html" target="_top"><span class="pidx">002</span>iX Consulting Platform</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">Multi-agent systems</span><span class="tech-tag">Autonomous workflows</span><span class="tech-tag">Business AI</span></div>
+            </div>
+          </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">03</span></div>
+            <div class="domain-main">
+              <p class="sub">Physical intelligence, connected hardware</p>
+              <h3>Robo Ventures</h3>
+              <p class="domain-desc">Intelligent machines that navigate, perceive, and interact with the physical world — bridging digital cognition with kinetic reality.</p>
+              <ul class="domain-links">
+                <li><a href="https://alemzhan-a.github.io/ixlab_website/projects/apex-autonomous-search-unit.html" target="_top"><span class="pidx">003</span>Apex — Autonomous Search Unit</a></li>
+                <li><a href="https://alemzhan-a.github.io/ixlab_website/projects/neural-play-hri-gaming-system.html" target="_top"><span class="pidx">004</span>Neural Play — HRI Gaming System</a></li>
+                <li><a href="https://alemzhan-a.github.io/ixlab_website/projects/bb2-spatial-intelligence-platform.html" target="_top"><span class="pidx">005</span>BB2 — Spatial Intelligence Platform</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">ROS</span><span class="tech-tag">LiDAR</span><span class="tech-tag">Computer vision</span><span class="tech-tag">Edge compute</span></div>
+            </div>
+          </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">04</span></div>
+            <div class="domain-main">
+              <p class="sub">Spatial computing, digital presence</p>
+              <h3>Immersive Intelligence</h3>
+              <p class="domain-desc">Immersive environments that dissolve the boundary between digital and physical — where spatial storytelling becomes sensory reality.</p>
+              <ul class="domain-links">
+                <li><a href="https://alemzhan-a.github.io/ixlab_website/projects/immersive-spatial-art.html" target="_top"><span class="pidx">006</span>Immersive Spatial Art</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">Virtual reality</span><span class="tech-tag">Generative art</span><span class="tech-tag">Spatial computing</span></div>
+            </div>
+          </li>
         </ol>
       </div>
     </section>
+
+    <!-- ── Students in Action ────────────────── -->
 </main>
 </body>
 </html>

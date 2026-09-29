@@ -1,14 +1,24 @@
-/* One item per Google Sites block. A block is ~430px wide in a 3-across
-   desktop row and ~390px on a phone, so the height barely changes and the
-   block's fixed aspect ratio fits on both. */
+/* One card per Google Sites block.
+   A block is roughly 430px wide in a 3-across desktop row and 390px on a
+   phone, so the card's height barely changes and the block's fixed aspect
+   ratio fits on both. No internal scrolling. */
 html, body { background: transparent; }
-body { overflow-x: hidden; margin: 0; }
-.domains li, .index li, .roster li, .names li { border-top: 0 !important; }
-.domains li:last-child, .index li:last-child { border-bottom: 0 !important; }
-.domains li { grid-template-columns: 2.5rem 1fr; gap: .9rem; padding: 0; }
-.index a { grid-template-columns: 1fr; gap: 1rem; padding: 0; }
-.index img { grid-column: 1; grid-row: 1; aspect-ratio: 16 / 9; }
-.index .n { grid-row: 2; }
-.index .txt { grid-row: 3; }
-.index .cat { grid-column: 1; grid-row: 4; margin-top: .6rem; }
-.work { display: block; }
+body { margin: 0; overflow-x: hidden; }
+
+.reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+.custom-cursor, .custom-cursor-ring { display: none !important; }
+
+/* hover lift would clip inside a tight block */
+.project:hover { transform: none; }
+
+/* the block is narrow on every device, so keep the spec list everywhere:
+   identical content means identical height */
+.project .specs { display: flex !important; }
+
+.steps.one { margin-top: 0; grid-template-columns: 1fr; border: 0; background: none; gap: 0; }
+.steps.one > div { border: 1px solid var(--line); border-radius: var(--r); }
+.mission { margin-top: 0; }
+
+/* A single technology domain rendered on its own, outside the trace list. */
+.domain { border-top: 0; padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--r); background: #fff; }
+.domain-links { margin-bottom: 1.1rem; }

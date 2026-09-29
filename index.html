@@ -3,292 +3,436 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>iX Lab — Carnegie Mellon University in Qatar</title>
-  <meta name="description" content="An experimental lab at Carnegie Mellon University in Qatar where students test, build and ship emerging technology: AI personas, agentic systems, robotics and immersive computing.">
-  <meta property="og:title" content="iX Lab — Carnegie Mellon University in Qatar">
-  <meta property="og:description" content="An experimental lab where students test, build and ship emerging technology.">
+  <title>iXLab Digital Frontier</title>
+  <meta name="description" content="A high-fidelity research portal showcasing the synergy of AI, robotics, and immersive technology at iXLab, where human intuition meets computational precision.">
+  <meta property="og:title" content="iXLab Digital Frontier">
+  <meta property="og:description" content="A high-fidelity research portal showcasing the synergy of AI, robotics, and immersive technology at iXLab, where human intuition meets computational precision.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://alemzhan-a.github.io/ixlab_website/images/og-cover.png">
   <meta property="og:url" content="https://alemzhan-a.github.io/ixlab_website/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://alemzhan-a.github.io/ixlab_website/">
+  <meta property="og:site_name" content="iXLab Digital Frontier">
   <meta name="theme-color" content="#C41230">
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>
+    // Embed mode: inside an iframe (Google Sites etc.) or ?embed=1. Set before first paint.
     (function(){try{if(window.self!==window.top||/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed');}catch(e){document.documentElement.classList.add('embed');}})();
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ResearchOrganization", "name": "iX EmTech Lab", "alternateName": "iXLab", "url": "https://alemzhan-a.github.io/ixlab_website/", "logo": "https://alemzhan-a.github.io/ixlab_website/images/logo-mark-red.png", "description": "An experimental lab at Carnegie Mellon University in Qatar where students test, build and ship emerging technology.", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Carnegie Mellon University in Qatar", "url": "https://www.qatar.cmu.edu/"}, "email": "savanid@cmu.edu"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ResearchOrganization", "name": "iX EmTech Lab", "alternateName": "iXLab", "url": "https://alemzhan-a.github.io/ixlab_website/", "logo": "https://alemzhan-a.github.io/ixlab_website/images/logo-mark-red.png", "description": "An experimental lab at Carnegie Mellon University in Qatar where students test, build and ship emerging technology across AI personas, agentic systems, robotics and immersive computing.", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Carnegie Mellon University in Qatar", "url": "https://www.qatar.cmu.edu/"}, "department": [{"@type": "Organization", "name": "Digital Human"}, {"@type": "Organization", "name": "Synergistic Intelligence"}, {"@type": "Organization", "name": "Robo Ventures"}, {"@type": "Organization", "name": "Immersive Intelligence"}], "email": "savanid@cmu.edu"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "iXLab projects", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://alemzhan-a.github.io/ixlab_website/projects/digital-ambassadors.html", "name": "Digital Ambassadors"}, {"@type": "ListItem", "position": 2, "url": "https://alemzhan-a.github.io/ixlab_website/projects/ix-consulting-platform.html", "name": "iX Consulting Platform"}, {"@type": "ListItem", "position": 3, "url": "https://alemzhan-a.github.io/ixlab_website/projects/apex-autonomous-search-unit.html", "name": "Apex — Autonomous Search Unit"}, {"@type": "ListItem", "position": 4, "url": "https://alemzhan-a.github.io/ixlab_website/projects/neural-play-hri-gaming-system.html", "name": "Neural Play — HRI Gaming System"}, {"@type": "ListItem", "position": 5, "url": "https://alemzhan-a.github.io/ixlab_website/projects/bb2-spatial-intelligence-platform.html", "name": "BB2 — Spatial Intelligence Platform"}, {"@type": "ListItem", "position": 6, "url": "https://alemzhan-a.github.io/ixlab_website/projects/immersive-spatial-art.html", "name": "Immersive Spatial Art"}]}</script>
 </head>
 <body>
 
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="topbar" id="topbar">
+  <div class="custom-cursor" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+
+  <!-- ── Navigation ─────────────────────────── -->
+  <header class="nav" id="nav">
     <div class="container">
-      <a class="brand" href="#top">
-        <img src="images/logo-mark-red.png" alt="" width="740" height="660">
-        <span>iX Lab</span>
+      <a href="#top" class="brand">
+        <img class="brand-logo" src="images/logo-mark-red.png" alt="" width="740" height="660">
+        <span><span class="brand-name">iX Lab</span><span class="brand-sub">Emerging tech, CMU Qatar</span></span>
       </a>
-      <nav aria-label="Primary">
-        <a href="#focus">Domains</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top">Home</a>
+        <a href="#about">About</a>
+        <a href="#focus">Focus Areas</a>
         <a href="#projects">Projects</a>
-        <a href="#about">People</a>
+        <a href="#about">Team</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button class="menu-btn" id="menu-open" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </header>
+
+  <div class="menu-overlay" id="menu" aria-hidden="true">
+    <button class="menu-close" id="menu-close" aria-label="Close menu">×</button>
+    <nav aria-label="Mobile">
+      <a href="#top" style="--i:0">Home</a>
+      <a href="#about" style="--i:1">About</a>
+      <a href="#focus" style="--i:2">Focus Areas</a>
+      <a href="#projects" style="--i:3">Projects</a>
+      <a href="#about" style="--i:4">Team</a>
+      <a href="#contact" style="--i:5">Contact</a>
+    </nav>
+    <div class="menu-foot">Carnegie Mellon University in Qatar, Information Systems</div>
+  </div>
 
   <main id="main">
     <span id="top"></span>
 
-    <section class="masthead">
+    <!-- ── Hero ──────────────────────────────── -->
+    <section class="hero grid-overlay">
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="noise"></div>
+      <div class="rail"></div>
+
       <div class="container">
-        <p class="inst">Carnegie Mellon University in Qatar — Information Systems</p>
-        <h1><img src="images/logo-mark-red.png" alt="iX" width="740" height="660"><span>Lab</span></h1>
-        <p class="think">Think. Build. Transform.</p>
-        <p class="statement">We focus on emerging technologies that can be tested, validated,
-          and scaled to deliver real-world value.</p>
-        <p class="sub">An innovative space for emerging tech-enabled education, where students
-          work hands-on with AI, robotics and immersive systems.</p>
-        <ul class="figures">
-          <li><b>4</b> technology domains</li>
-          <li><b>7+</b> active projects</li>
-          <li><b>10+</b> researchers and lab assistants</li>
-          <li><b>&#8734;</b> possibilities explored</li>
-        </ul>
+        <p class="hero-eyebrow enter" style="--d:.15s">
+          <span class="dot"></span>
+          Carnegie Mellon University in Qatar · Information Systems
+          <span class="dot"></span>
+        </p>
+
+        <h1 class="enter" style="--d:.3s">
+          <img class="logo-glyph" src="images/logo-mark-red.png" alt="iX" width="740" height="660" decoding="async" fetchpriority="high">
+          <span class="word">Lab</span>
+        </h1>
+
+        <p class="hero-tagline enter" style="--d:.55s">
+          <span class="rule"></span>Think. Build. Transform.<span class="rule"></span>
+        </p>
+
+        <p class="hero-sub enter" style="--d:.7s">An innovative space for emerging tech-enabled education.</p>
+
+        <div class="hero-actions enter" style="--d:.85s">
+          <a href="#projects" class="btn btn-primary">Explore projects</a>
+          <a href="#about" class="btn btn-ghost">Discover the lab</a>
+        </div>
+
+        <div class="stats enter" style="--d:1s">
+          <div><div class="val">4</div><div class="lbl">Tech focus domains</div></div>
+          <div><div class="val">7+</div><div class="lbl">Active projects</div></div>
+          <div><div class="val">10+</div><div class="lbl">Researchers / lab assistants</div></div>
+          <div><div class="val">&#8734;</div><div class="lbl">Possibilities explored</div></div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue enter" style="--d:1.2s">
+        <span>Scroll to explore</span>
+        <span class="stem"></span>
+      </a>
+
+    </section>
+
+    <!-- ── About ─────────────────────────────── -->
+    <section id="about" class="block about">
+      <div class="bg grid-overlay"></div>
+      <div class="glow"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="label">Who we are</div>
+          <div class="cols">
+            <h2>A Living Laboratory<br>of Interaction</h2>
+            <p>The iXLab at Carnegie Mellon University in Qatar is the frontier where emerging technologies are not merely studied — they are <strong>tested, validated, and transformed</strong> into deployable real-world solutions. We bridge the gap between academic research and industry application.</p>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="label">Core team</div>
+            <div class="team-list">
+              <div><span class="avatar" aria-hidden="true">SV</span><div><div class="role">Lab director</div><div class="name">Prof. Savanid (Nui) Vatanasakdakul</div></div></div>
+              <div><span class="avatar" aria-hidden="true">PG</span><div><div class="role">Lab supervisor</div><div class="name">Preetha Gopinath</div></div></div>
+              <div><span class="avatar" aria-hidden="true">DK</span><div><div class="role">Lab supervisor</div><div class="name">Devi G Kurup</div></div></div>
+              <div><span class="avatar" aria-hidden="true">MA</span><div><div class="role">Lab supervisor</div><div class="name">Mazeeda Alihassan</div></div></div>
+              <div><span class="avatar" aria-hidden="true">FC</span><div><div class="role">Lab admin</div><div class="name">Fatima Chaudhry</div></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="label">Lab assistants</div>
+            <div class="assist-grid">
+              <div><span class="avatar sm" aria-hidden="true">AA</span><span>Alemzhan Akhmetzhanov</span></div>
+              <div><span class="avatar sm" aria-hidden="true">RA</span><span>Rym Ameuri</span></div>
+              <div><span class="avatar sm" aria-hidden="true">AB</span><span>Alisher Babajanov</span></div>
+              <div><span class="avatar sm" aria-hidden="true">JK</span><span>James Kong</span></div>
+              <div><span class="avatar sm" aria-hidden="true">SS</span><span>Shin Phyu Sin</span></div>
+              <div><span class="avatar sm" aria-hidden="true">BR</span><span>Belard Rutayisire</span></div>
+              <div><span class="avatar sm" aria-hidden="true">JR</span><span>Jeremy Ru</span></div>
+              <div><span class="avatar sm" aria-hidden="true">AR</span><span>Adam Rakab</span></div>
+              <div><span class="avatar sm" aria-hidden="true">CQ</span><span>Chenyu Qiu</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="steps">
+          <div><div class="num">01</div><div class="t">Explore</div><p>Discovering emerging technologies in an experimental lab environment</p></div>
+          <div><div class="num">02</div><div class="t">Build</div><p>Hands-on prototyping with real hardware and cutting-edge software stacks</p></div>
+          <div><div class="num">03</div><div class="t">Collaborate</div><p>Working across disciplines, bridging research and practical application</p></div>
+          <div><div class="num">04</div><div class="t">Transform</div><p>Deploying real-world solutions that advance the IS curriculum</p></div>
+        </div>
       </div>
     </section>
 
-    <section id="focus" class="sec">
+    <!-- ── Focus Areas ───────────────────────── -->
+    <section id="focus" class="block focus">
+      <div class="bg"></div>
+      <div class="bg grid-overlay"></div>
+      <div class="glow"></div>
       <div class="container">
-        <h2><span>01</span> Emerging technologies at the frontier</h2>
-        <p class="lede">We operate at the nexus of four critical domains — each a vector of
-          transformation where research-grade innovation meets deployable, real-world value.</p>
+        <div class="section-head reveal">
+          <div class="label">Technology domains</div>
+          <div class="cols">
+            <h2>Emerging Technologies<br>at the Frontier</h2>
+            <p>We operate at the nexus of four critical domains — each a <strong>vector of transformation</strong> where research-grade innovation meets deployable, real-world value.</p>
+          </div>
+        </div>
+
         <ol class="domains">
-        <li>
-          <p class="n">01</p>
-          <div>
-            <h3>Digital Human</h3>
-            <p class="sub">Synthetic intelligence, human interface</p>
-            <p>Neural architectures that embody human-like personas — digital entities capable of nuanced, context-aware engagement across domains.</p>
-            <p class="meta">Projects: <a href="projects/digital-ambassadors.html">Digital Ambassadors</a></p>
-            <p class="meta">Conversational AI, avatar synthesis, natural language</p>
-          </div>
-        </li>
-        <li>
-          <p class="n">02</p>
-          <div>
-            <h3>Synergistic Intelligence</h3>
-            <p class="sub">Autonomous systems, multi-agent orchestration</p>
-            <p>Self-directed AI systems that reason, plan, and execute complex workflows — operating at the intersection of intelligence and autonomy.</p>
-            <p class="meta">Projects: <a href="projects/ix-consulting-platform.html">iX Consulting Platform</a></p>
-            <p class="meta">Multi-agent systems, autonomous workflows, business intelligence</p>
-          </div>
-        </li>
-        <li>
-          <p class="n">03</p>
-          <div>
-            <h3>Robo Ventures</h3>
-            <p class="sub">Physical intelligence, connected hardware</p>
-            <p>Intelligent machines that navigate, perceive, and interact with the physical world — bridging digital cognition with kinetic reality.</p>
-            <p class="meta">Projects: <a href="projects/apex-autonomous-search-unit.html">Apex — Autonomous Search Unit</a>, <a href="projects/neural-play-hri-gaming-system.html">Neural Play — HRI Gaming System</a>, <a href="projects/bb2-spatial-intelligence-platform.html">BB2 — Spatial Intelligence Platform</a></p>
-            <p class="meta">ROS, LiDAR, computer vision, edge compute</p>
-          </div>
-        </li>
-        <li>
-          <p class="n">04</p>
-          <div>
-            <h3>Immersive Intelligence</h3>
-            <p class="sub">Spatial computing, digital presence</p>
-            <p>Immersive environments that dissolve the boundary between digital and physical — where spatial storytelling becomes sensory reality.</p>
-            <p class="meta">Projects: <a href="projects/immersive-spatial-art.html">Immersive Spatial Art</a></p>
-            <p class="meta">Virtual reality, generative art, spatial computing</p>
-          </div>
-        </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">01</span></div>
+            <div class="domain-main">
+              <p class="sub">Synthetic intelligence, human interface</p>
+              <h3>Digital Human</h3>
+              <p class="domain-desc">Neural architectures that embody human-like personas — digital entities capable of nuanced, context-aware engagement across domains.</p>
+              <ul class="domain-links">
+                <li><a href="projects/digital-ambassadors.html"><span class="pidx">001</span>Digital Ambassadors</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">Conversational AI</span><span class="tech-tag">Avatar synthesis</span><span class="tech-tag">NLP</span></div>
+            </div>
+          </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">02</span></div>
+            <div class="domain-main">
+              <p class="sub">Autonomous systems, multi-agent orchestration</p>
+              <h3>Synergistic Intelligence</h3>
+              <p class="domain-desc">Self-directed AI systems that reason, plan, and execute complex workflows — operating at the intersection of intelligence and autonomy.</p>
+              <ul class="domain-links">
+                <li><a href="projects/ix-consulting-platform.html"><span class="pidx">002</span>iX Consulting Platform</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">Multi-agent systems</span><span class="tech-tag">Autonomous workflows</span><span class="tech-tag">Business AI</span></div>
+            </div>
+          </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">03</span></div>
+            <div class="domain-main">
+              <p class="sub">Physical intelligence, connected hardware</p>
+              <h3>Robo Ventures</h3>
+              <p class="domain-desc">Intelligent machines that navigate, perceive, and interact with the physical world — bridging digital cognition with kinetic reality.</p>
+              <ul class="domain-links">
+                <li><a href="projects/apex-autonomous-search-unit.html"><span class="pidx">003</span>Apex — Autonomous Search Unit</a></li>
+                <li><a href="projects/neural-play-hri-gaming-system.html"><span class="pidx">004</span>Neural Play — HRI Gaming System</a></li>
+                <li><a href="projects/bb2-spatial-intelligence-platform.html"><span class="pidx">005</span>BB2 — Spatial Intelligence Platform</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">ROS</span><span class="tech-tag">LiDAR</span><span class="tech-tag">Computer vision</span><span class="tech-tag">Edge compute</span></div>
+            </div>
+          </li>
+          <li class="domain">
+            <div class="domain-rail"><span class="via"></span><span class="rail-num">04</span></div>
+            <div class="domain-main">
+              <p class="sub">Spatial computing, digital presence</p>
+              <h3>Immersive Intelligence</h3>
+              <p class="domain-desc">Immersive environments that dissolve the boundary between digital and physical — where spatial storytelling becomes sensory reality.</p>
+              <ul class="domain-links">
+                <li><a href="projects/immersive-spatial-art.html"><span class="pidx">006</span>Immersive Spatial Art</a></li>
+              </ul>
+              <div class="tags"><span class="tech-tag">Virtual reality</span><span class="tech-tag">Generative art</span><span class="tech-tag">Spatial computing</span></div>
+            </div>
+          </li>
         </ol>
       </div>
     </section>
 
-    <section id="projects" class="sec">
+    <!-- ── Students in Action ────────────────── -->
+    <section class="block action">
+      <div class="bg"></div>
+      <div class="bg grid-overlay"></div>
+      <div class="glow"></div>
       <div class="container">
-        <h2><span>02</span> Project intelligence graph</h2>
-        <p class="lede">Each project is a distinct experiment in human-machine symbiosis,
-          designed to push the outer limits of what is possible with emerging technology.</p>
-        <ol class="index">
-        <li>
-          <a href="projects/digital-ambassadors.html">
-            <span class="n">001</span>
-            <img src="images/duo/9d7f21378.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
-            <span class="txt">
-              <span class="t">Digital Ambassadors</span>
-              <span class="s">Synthetic Identity · Conversational Intelligence</span>
-              <span class="d">Neural-link AI personas representing the Information Systems program at CMU Qatar — engaging prospective students and visitors with intelligent, context-aware conversational guidance. Each ambassador is a distinct synthetic identity, purpose-built for empathetic human engagement.</span>
-              <span class="meta">Conversational AI, Avatar Synthesis, NLP, CMU Qatar</span>
-            </span>
-            <span class="cat">AI Persona</span>
-          </a>
-        </li>
-        <li>
-          <a href="projects/ix-consulting-platform.html">
-            <span class="n">002</span>
-            <img src="images/duo/ed2e66f8a.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
-            <span class="txt">
-              <span class="t">iX Consulting Platform</span>
-              <span class="s">Multi-Agent Orchestration · Autonomous Business Intelligence</span>
-              <span class="d">A simulated consulting firm where AI agents assume professional roles — autonomously advising, analyzing datasets, and delivering strategic recommendations. Explores how multi-agent system architectures can replicate and transcend real-world business consulting workflows.</span>
-              <span class="meta">Multi-Agent Systems, Autonomous Workflows, Business AI, Consulting</span>
-            </span>
-            <span class="cat">Agentic AI</span>
-          </a>
-        </li>
-        <li>
-          <a href="projects/apex-autonomous-search-unit.html">
-            <span class="n">003</span>
-            <img src="images/duo/bc4896577.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
-            <span class="txt">
-              <span class="t">Apex — Autonomous Search Unit</span>
-              <span class="s">Quadruped Autonomy · Emergency Navigation Systems</span>
-              <span class="d">An autonomous robotic intelligence system architected for search and emergency response scenarios. Capable of navigating complex, unstructured terrains in real-time — designed as the frontline synthetic first-responder that operates where humans cannot.</span>
-              <span class="meta">Unitree Go2, Autonomous Navigation, Emergency Response, Quadruped</span>
-            </span>
-            <span class="cat">Robotics &amp; IoT</span>
-          </a>
-        </li>
-        <li>
-          <a href="projects/neural-play-hri-gaming-system.html">
-            <span class="n">004</span>
-            <img src="images/duo/6864c05aa.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
-            <span class="txt">
-              <span class="t">Neural Play — HRI Gaming System</span>
-              <span class="s">Human-Robot Interaction · Real-Time Vision Intelligence</span>
-              <span class="d">The frontier of human-robot interaction through the language of play. An AI-powered board game platform where a Niryo Ned 2 robotic arm perceives the game state via real-time computer vision and executes precision moves through vacuum-actuated end-effectors — competing with and against human players.</span>
-              <span class="meta">Niryo Ned 2, Computer Vision, HRI, Game AI, Robotics</span>
-            </span>
-            <span class="cat">Robotics &amp; IoT</span>
-          </a>
-        </li>
-        <li>
-          <a href="projects/bb2-spatial-intelligence-platform.html">
-            <span class="n">005</span>
-            <img src="images/duo/3671905f0.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
-            <span class="txt">
-              <span class="t">BB2 — Spatial Intelligence Platform</span>
-              <span class="s">LiDAR Mapping · Real-Time Spatial Awareness</span>
-              <span class="d">A next-generation smart vehicle platform engineered for intelligent navigation and interactive engagement in uncontrolled real-world environments. Equipped with LiDAR sensor arrays and depth vision systems, BB2 constructs live spatial maps and navigates autonomously with precision.</span>
-              <span class="meta">ROS, LiDAR, Raspberry Pi, Depth Vision, Autonomous Navigation</span>
-            </span>
-            <span class="cat">Robotics &amp; IoT</span>
-          </a>
-        </li>
-        <li>
-          <a href="projects/immersive-spatial-art.html">
-            <span class="n">006</span>
-            <img src="images/duo/5ef65326a.jpg" alt="" width="900" height="900" loading="lazy" decoding="async">
-            <span class="txt">
-              <span class="t">Immersive Spatial Art</span>
-              <span class="s">Virtual Reality · Generative Aesthetics · Spatial Storytelling</span>
-              <span class="d">A multi-layered immersive ecosystem that dissolves the boundary between physical and digital creativity. Students architect VR environments from scratch, paint in three-dimensional space, and transmute their creations into generative visuals, AI-powered music, and emergent art — exploring the full spectrum of human-digital co-creation.</span>
-              <span class="meta">Virtual Reality, Digital Art, Generative AI, Spatial Computing, Experimental</span>
-            </span>
-            <span class="cat">Immersive VR</span>
-          </a>
-        </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="sec">
-      <div class="container">
-        <h2><span>03</span> How we work</h2>
-        <p class="lede">Hands-on exploration, real-world prototyping and collaborative
-          innovation — not as a workshop, but as a daily practice.</p>
-        <ol class="work">
-        <li>
-          <p class="n">01</p>
-          <h3>Explore</h3>
-          <p class="sub">Discovery mode, activated</p>
-          <p>Students immerse themselves in the frontier — hands on hardware, minds on possibility. Every experiment is a new vector of understanding.</p>
-          <p class="meta">Four domains active</p>
-        </li>
-        <li>
-          <p class="n">02</p>
-          <h3>Build</h3>
-          <p class="sub">From concept to creation</p>
-          <p>Real hardware. Real software. Real stakes. The iXLab is where ideas are stress-tested against reality — and survive.</p>
-          <p class="meta">Seven live projects</p>
-        </li>
-        <li>
-          <p class="n">03</p>
-          <h3>Collaborate</h3>
-          <p class="sub">Cross-domain synthesis</p>
-          <p>Information Systems researchers intersect with diverse disciplines, where different perspectives spark breakthrough innovations.</p>
-          <p class="meta">Ten researchers</p>
-        </li>
-        <li>
-          <p class="n">04</p>
-          <h3>Transform</h3>
-          <p class="sub">Research becomes reality</p>
-          <p>Lab innovations are not shelved — they're deployed. Integrated into the IS curriculum, handed to industry, and released into the world.</p>
-          <p class="meta">Open-ended impact</p>
-        </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="about" class="sec">
-      <div class="container">
-        <h2><span>04</span> A living laboratory of interaction</h2>
-        <p class="lede">The iXLab at Carnegie Mellon University in Qatar is the frontier where
-          emerging technologies are not merely studied — they are tested, validated and
-          transformed into deployable real-world solutions. We bridge the gap between academic
-          research and industry application.</p>
-        <div class="people">
-          <div>
-            <h3>Core team</h3>
-            <ul class="roster">
-          <li><span class="r">Lab director</span><span class="nm">Prof. Savanid (Nui) Vatanasakdakul</span></li>
-          <li><span class="r">Lab supervisor</span><span class="nm">Preetha Gopinath</span></li>
-          <li><span class="r">Lab supervisor</span><span class="nm">Devi G Kurup</span></li>
-          <li><span class="r">Lab supervisor</span><span class="nm">Mazeeda Alihassan</span></li>
-          <li><span class="r">Lab admin</span><span class="nm">Fatima Chaudhry</span></li>
-            </ul>
+        <div class="section-head reveal">
+          <div class="label">Students in action</div>
+          <div class="cols">
+            <h2>Students<br>In Action</h2>
+            <p>Hands-on exploration, real-world prototyping, and collaborative innovation — not as a workshop, but as a <strong>daily practice</strong> at the iXLab.</p>
           </div>
-          <div>
-            <h3>Lab assistants</h3>
-            <ul class="names">
-          <li>Alemzhan Akhmetzhanov</li>
-          <li>Rym Ameuri</li>
-          <li>Alisher Babajanov</li>
-          <li>James Kong</li>
-          <li>Shin Phyu Sin</li>
-          <li>Belard Rutayisire</li>
-          <li>Jeremy Ru</li>
-          <li>Adam Rakab</li>
-          <li>Chenyu Qiu</li>
-            </ul>
+        </div>
+
+        <div class="verbs">
+          <div class="verb-card">
+            <div class="verb-top"><h3>Explore</h3><div class="metric"><div class="v">Emerging Tech</div><div class="lbl">Domains Active</div></div></div>
+            <div class="verb-head">Discovery Mode: Activated</div>
+            <p>Students immerse themselves in the frontier — hands on hardware, minds on possibility. Every experiment is a new vector of understanding.</p>
+          </div>
+          <div class="verb-card">
+            <div class="verb-top"><h3>Build</h3><div class="metric"><div class="v">7+</div><div class="lbl">Live Projects</div></div></div>
+            <div class="verb-head">From Concept to Creation</div>
+            <p>Real hardware. Real software. Real stakes. The iXLab is where ideas are stress-tested against reality — and survive.</p>
+          </div>
+          <div class="verb-card">
+            <div class="verb-top"><h3>Collaborate</h3><div class="metric"><div class="v">10+</div><div class="lbl">Researchers</div></div></div>
+            <div class="verb-head">Cross-Domain Synthesis</div>
+            <p>Information Systems researchers intersect with diverse disciplines, where different perspectives spark breakthrough innovations.</p>
+          </div>
+          <div class="verb-card">
+            <div class="verb-top"><h3>Transform</h3><div class="metric"><div class="v">∞</div><div class="lbl">Impact Potential</div></div></div>
+            <div class="verb-head">Research Becomes Reality</div>
+            <p>Lab innovations are not shelved — they're deployed. Integrated into the IS curriculum, handed to industry, and released into the world.</p>
+          </div>
+        </div>
+
+        <div class="mission">
+          <div class="bg grid-overlay"></div>
+          <div class="inner">
+            <div class="label">Our mission</div>
+            <blockquote>“We focus on emerging technologies that can be tested, validated, and <span>scaled to deliver real-world value.</span>”</blockquote>
+            <div class="mission-by">iXLab, Carnegie Mellon University in Qatar</div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="sec contact">
+    <!-- ── Projects ──────────────────────────── -->
+    <section id="projects" class="block projects">
+      <div class="bg grid-overlay"></div>
+      <div class="glow"></div>
       <div class="container">
-        <h2><span>05</span> Let&#8217;s build the future together</h2>
-        <p class="lede">Whether you are a prospective student, an industry partner or a fellow
-          researcher — the iXLab is open to collaboration, inquiry and innovation.</p>
-        <a class="mail" href="mailto:savanid@cmu.edu">savanid@cmu.edu</a>
-        <ul class="card-lines">
-          <li>Prof. Savanid (Nui) Vatanasakdakul, Lab director</li>
-          <li>Information Systems Department</li>
-          <li>Carnegie Mellon University in Qatar</li>
-        </ul>
+        <div class="section-head reveal">
+          <div class="label">Projects</div>
+          <div class="cols">
+            <h2>Project<br>Intelligence Graph</h2>
+            <p>Example of projects — each a distinct experiment in human-machine symbiosis, designed to push the <strong>outer limits of what's possible</strong> with emerging technology.</p>
+          </div>
+        </div>
+
+        <div class="project-grid">
+
+          <article class="project">
+            <p class="project-meta"><span class="cat">AI Persona</span><span class="idx">001</span></p>
+            <div class="project-img"><img src="images/duo/9d7f21378.jpg" alt="Digital Ambassadors" loading="lazy" decoding="async" width="900" height="900"></div>
+            <div class="project-body">
+              <h3><a href="projects/digital-ambassadors.html">Digital Ambassadors</a></h3>
+              <span class="subtitle">Synthetic Identity · Conversational Intelligence</span>
+              
+              <p class="desc">Neural-link AI personas representing the Information Systems program at CMU Qatar — engaging prospective students and visitors with intelligent, context-aware conversational guidance. Each ambassador is a distinct synthetic identity, purpose-built for empathetic human engagement.</p>
+              <div class="specs">
+                <div><div><span class="k">Technology Stack</span><div class="v">LiveAvatar API · LLM Integration · Custom Context Engine</div></div></div>
+                <div><div><span class="k">Interface Mode</span><div class="v">Real-time Conversational AI with Avatar Rendering</div></div></div>
+                <div><div><span class="k">Application Domain</span><div class="v">University Engagement · Prospective Student Onboarding</div></div></div>
+              </div>
+              <div class="tags"><span class="tech-tag">Conversational AI</span><span class="tech-tag">Avatar Synthesis</span><span class="tech-tag">NLP</span><span class="tech-tag">CMU Qatar</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-meta"><span class="cat">Agentic AI</span><span class="idx">002</span></p>
+            <div class="project-img"><img src="images/duo/ed2e66f8a.jpg" alt="iX Consulting Platform" loading="lazy" decoding="async" width="900" height="900"></div>
+            <div class="project-body">
+              <h3><a href="projects/ix-consulting-platform.html">iX Consulting Platform</a></h3>
+              <span class="subtitle">Multi-Agent Orchestration · Autonomous Business Intelligence</span>
+              
+              <p class="desc">A simulated consulting firm where AI agents assume professional roles — autonomously advising, analyzing datasets, and delivering strategic recommendations. Explores how multi-agent system architectures can replicate and transcend real-world business consulting workflows.</p>
+              <div class="specs">
+                <div><div><span class="k">Agent Architecture</span><div class="v">Multi-Agent Orchestration with Role-Based Specialization</div></div></div>
+                <div><div><span class="k">Workflow Engine</span><div class="v">Autonomous Task Delegation &amp; Parallel Execution Pipeline</div></div></div>
+                <div><div><span class="k">Research Impact</span><div class="v">Bridges academic AI research with practical industry deployment</div></div></div>
+              </div>
+              <div class="tags"><span class="tech-tag">Multi-Agent Systems</span><span class="tech-tag">Autonomous Workflows</span><span class="tech-tag">Business AI</span><span class="tech-tag">Consulting</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-meta"><span class="cat">Robotics &amp; IoT</span><span class="idx">003</span></p>
+            <div class="project-img"><img src="images/duo/bc4896577.jpg" alt="Apex — Autonomous Search Unit" loading="lazy" decoding="async" width="900" height="900"></div>
+            <div class="project-body">
+              <h3><a href="projects/apex-autonomous-search-unit.html">Apex — Autonomous Search Unit</a></h3>
+              <span class="subtitle">Quadruped Autonomy · Emergency Navigation Systems</span>
+              
+              <p class="desc">An autonomous robotic intelligence system architected for search and emergency response scenarios. Capable of navigating complex, unstructured terrains in real-time — designed as the frontline synthetic first-responder that operates where humans cannot.</p>
+              <div class="specs">
+                <div><div><span class="k">Hardware Platform</span><div class="v">Unitree Go2 EDU Quadruped · Onboard Edge Controller</div></div></div>
+                <div><div><span class="k">Navigation Mode</span><div class="v">Autonomous Pathfinding in Complex Unstructured Environments</div></div></div>
+                <div><div><span class="k">Mission Profile</span><div class="v">First-Responder Support · Search &amp; Emergency Operations</div></div></div>
+              </div>
+              <div class="tags"><span class="tech-tag">Unitree Go2</span><span class="tech-tag">Autonomous Navigation</span><span class="tech-tag">Emergency Response</span><span class="tech-tag">Quadruped</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-meta"><span class="cat">Robotics &amp; IoT</span><span class="idx">004</span></p>
+            <div class="project-img"><img src="images/duo/6864c05aa.jpg" alt="Neural Play — HRI Gaming System" loading="lazy" decoding="async" width="900" height="900"></div>
+            <div class="project-body">
+              <h3><a href="projects/neural-play-hri-gaming-system.html">Neural Play — HRI Gaming System</a></h3>
+              <span class="subtitle">Human-Robot Interaction · Real-Time Vision Intelligence</span>
+              
+              <p class="desc">The frontier of human-robot interaction through the language of play. An AI-powered board game platform where a Niryo Ned 2 robotic arm perceives the game state via real-time computer vision and executes precision moves through vacuum-actuated end-effectors — competing with and against human players.</p>
+              <div class="specs">
+                <div><div><span class="k">Robotic Platform</span><div class="v">Niryo Ned 2 6-DOF Arm · Vacuum Actuated End-Effector</div></div></div>
+                <div><div><span class="k">Vision System</span><div class="v">Real-Time Board State Detection via Computer Vision</div></div></div>
+                <div><div><span class="k">AI Engine</span><div class="v">Autonomous Game Move Planning &amp; Execution Architecture</div></div></div>
+              </div>
+              <div class="tags"><span class="tech-tag">Niryo Ned 2</span><span class="tech-tag">Computer Vision</span><span class="tech-tag">HRI</span><span class="tech-tag">Game AI</span><span class="tech-tag">Robotics</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-meta"><span class="cat">Robotics &amp; IoT</span><span class="idx">005</span></p>
+            <div class="project-img"><img src="images/duo/3671905f0.jpg" alt="BB2 — Spatial Intelligence Platform" loading="lazy" decoding="async" width="900" height="900"></div>
+            <div class="project-body">
+              <h3><a href="projects/bb2-spatial-intelligence-platform.html">BB2 — Spatial Intelligence Platform</a></h3>
+              <span class="subtitle">LiDAR Mapping · Real-Time Spatial Awareness</span>
+              
+              <p class="desc">A next-generation smart vehicle platform engineered for intelligent navigation and interactive engagement in uncontrolled real-world environments. Equipped with LiDAR sensor arrays and depth vision systems, BB2 constructs live spatial maps and navigates autonomously with precision.</p>
+              <div class="specs">
+                <div><div><span class="k">Core Platform</span><div class="v">ROS-Based Architecture · Raspberry Pi Edge Compute</div></div></div>
+                <div><div><span class="k">Sensor Array</span><div class="v">LiDAR Spatial Mapping · Depth Vision · RRC Lite Control</div></div></div>
+                <div><div><span class="k">Capability</span><div class="v">Real-Time Spatial Awareness &amp; Intelligent Interactive Navigation</div></div></div>
+              </div>
+              <div class="tags"><span class="tech-tag">ROS</span><span class="tech-tag">LiDAR</span><span class="tech-tag">Raspberry Pi</span><span class="tech-tag">Depth Vision</span><span class="tech-tag">Autonomous Navigation</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <p class="project-meta"><span class="cat">Immersive VR</span><span class="idx">006</span></p>
+            <div class="project-img"><img src="images/duo/5ef65326a.jpg" alt="Immersive Spatial Art" loading="lazy" decoding="async" width="900" height="900"></div>
+            <div class="project-body">
+              <h3><a href="projects/immersive-spatial-art.html">Immersive Spatial Art</a></h3>
+              <span class="subtitle">Virtual Reality · Generative Aesthetics · Spatial Storytelling</span>
+              
+              <p class="desc">A multi-layered immersive ecosystem that dissolves the boundary between physical and digital creativity. Students architect VR environments from scratch, paint in three-dimensional space, and transmute their creations into generative visuals, AI-powered music, and emergent art — exploring the full spectrum of human-digital co-creation.</p>
+              <div class="specs">
+                <div><div><span class="k">VR Platform</span><div class="v">Immersive Spatial Drawing &amp; Environment Construction</div></div></div>
+                <div><div><span class="k">Digital Art Mode</span><div class="v">3D Virtual Drawing · Generative Visual Synthesis</div></div></div>
+                <div><div><span class="k">Experimental Layer</span><div class="v">AI-Powered Transmutation of VR Art into Music &amp; Generative Media</div></div></div>
+              </div>
+              <div class="tags"><span class="tech-tag">Virtual Reality</span><span class="tech-tag">Digital Art</span><span class="tech-tag">Generative AI</span><span class="tech-tag">Spatial Computing</span><span class="tech-tag">Experimental</span></div>
+            </div>
+          </article>
+
+        </div>
       </div>
     </section>
+
+    <!-- ── Contact ───────────────────────────── -->
+    <section id="contact" class="block contact">
+      <div class="bg grid-overlay"></div>
+      <div class="glow"></div>
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="label">Contact</div>
+        </div>
+
+        <div class="contact-grid">
+          <div>
+            <h2>Let's Build<br>the Future<br>Together.</h2>
+            <p>Whether you're a prospective student, an industry partner, or a fellow researcher — the iXLab is always open to collaboration, inquiry, and innovation.</p>
+          </div>
+
+          <div class="card contact-card">
+            <div class="label">Lab director</div>
+            <h3>Prof. Savanid (Nui) Vatanasakdakul</h3>
+            <div class="role">Lab director, iX EmTech Lab</div>
+            <div class="contact-lines">
+              <div><div class="ico">@</div><a href="mailto:savanid@cmu.edu">savanid@cmu.edu</a></div>
+              <div><div class="ico">◉</div><span>Information Systems Department</span></div>
+              <div><div class="ico">⬡</div><span>Carnegie Mellon University in Qatar</span></div>
+            </div>
+            <a href="mailto:savanid@cmu.edu" class="btn btn-primary send-btn">Email the lab director</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
   </main>
 
   <script src="main.js" defer></script>
