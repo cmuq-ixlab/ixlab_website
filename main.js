@@ -170,38 +170,4 @@
     start();
   }
 
-  /* ── Project filters (progressive enhancement) ────────────
-     The chip bar ships hidden and is revealed only here, so with
-     JavaScript off every project stays visible. */
-  var filterBar = document.getElementById('project-filters');
-  var grid = document.getElementById('project-grid');
-  if (filterBar && grid) {
-    var status = document.getElementById('filter-status');
-    var cards = Array.prototype.slice.call(grid.querySelectorAll('.project'));
-    var chips = Array.prototype.slice.call(filterBar.querySelectorAll('.chip'));
-    filterBar.hidden = false;
-
-    function apply(value) {
-      var shown = 0;
-      cards.forEach(function (card) {
-        var match = value === 'all' || card.getAttribute('data-cat') === value;
-        card.hidden = !match;
-        if (match) shown++;
-      });
-      chips.forEach(function (chip) {
-        var on = chip.getAttribute('data-filter') === value;
-        chip.classList.toggle('is-on', on);
-        chip.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      if (status) {
-        status.textContent = value === 'all'
-          ? ''
-          : 'Showing ' + shown + ' ' + (shown === 1 ? 'project' : 'projects') + ' in ' + value + '.';
-      }
-    }
-    filterBar.addEventListener('click', function (e) {
-      var chip = e.target.closest('.chip');
-      if (chip) apply(chip.getAttribute('data-filter'));
-    });
-  }
 })();
