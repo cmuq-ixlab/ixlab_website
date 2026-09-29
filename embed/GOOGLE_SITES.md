@@ -36,10 +36,10 @@ These scroll internally on a phone. Never add `scrolling="no"`.
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/focus.html" style="width:100%;height:1040px;border:0;display:block" loading="lazy" title="iX Lab — Focus Areas"></iframe>
 ```
 
-**Students in Action** — 1470px
+**Students in Action** — 1440px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1470px;border:0;display:block" loading="lazy" title="iX Lab — Students in Action"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1440px;border:0;display:block" loading="lazy" title="iX Lab — Students in Action"></iframe>
 ```
 
 **Projects** — 2170px

@@ -87,18 +87,18 @@ h1, h2, h3, p, blockquote { margin: 0; }
 .hairline { height: 1px; width: 100%; background: var(--line); }
 
 /* Section scaffolding */
-section.block { position: relative; padding: 7rem 0; overflow: hidden; }
+section.block { position: relative; padding: 5.5rem 0; overflow: hidden; }
 section.block > .bg { position: absolute; inset: 0; }
 section.block > .container { position: relative; z-index: 1; }
 
-.section-head { margin-bottom: 3.5rem; }
-.section-head .cols { display: grid; gap: 1.5rem; align-items: end; }
+.section-head { margin-bottom: 2.5rem; }
+.section-head .cols { display: grid; gap: 1.25rem; align-items: end; }
 .section-head h2 {
   font-weight: 700;
-  font-size: clamp(2.25rem, 4.2vw, 3.5rem);
-  line-height: 1.05;
-  letter-spacing: -.025em;
-  max-width: 14ch;
+  font-size: clamp(2.1rem, 4vw, 3.4rem);
+  line-height: 1.06;
+  letter-spacing: -.03em;
+  max-width: 26ch;
 }
 .section-head p { color: var(--muted); font-size: 1.0625rem; line-height: 1.65; max-width: 52ch; }
 .section-head p strong { color: var(--ink); font-weight: 500; }
