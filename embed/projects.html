@@ -24,13 +24,21 @@
           </div>
         </div>
 
-        <div class="project-grid">
+        <div class="filters" id="project-filters" role="group" aria-label="Filter projects by domain" hidden>
+          <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All<span class="chip-n">6</span></button>
+          <button type="button" class="chip" data-filter="AI Persona" aria-pressed="false">AI Persona<span class="chip-n">1</span></button>
+          <button type="button" class="chip" data-filter="Agentic AI" aria-pressed="false">Agentic AI<span class="chip-n">1</span></button>
+          <button type="button" class="chip" data-filter="Robotics &amp; IoT" aria-pressed="false">Robotics &amp; IoT<span class="chip-n">3</span></button>
+          <button type="button" class="chip" data-filter="Immersive VR" aria-pressed="false">Immersive VR<span class="chip-n">1</span></button>
+        </div>
+        <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
+        <div class="project-grid" id="project-grid">
 
-          <article class="project gradient-border">
+          <article class="project gradient-border" data-cat="AI Persona">
             <div class="project-img"><img src="../images/9d7f21378.jpg" alt="Digital Ambassadors" loading="lazy" decoding="async" width="900" height="900"></div>
             <div class="project-body">
               <div class="project-meta"><span class="cat">AI Persona</span><span class="idx">001</span></div>
-              <h3>Digital Ambassadors</h3>
+              <h3><a href="https://alemzhan-a.github.io/ixlab_website/projects/digital-ambassadors.html" target="_top">Digital Ambassadors</a></h3>
               <span class="subtitle">Synthetic Identity · Conversational Intelligence</span>
               
               <p class="desc">Neural-link AI personas representing the Information Systems program at CMU Qatar — engaging prospective students and visitors with intelligent, context-aware conversational guidance. Each ambassador is a distinct synthetic identity, purpose-built for empathetic human engagement.</p>
@@ -43,11 +51,11 @@
             </div>
           </article>
 
-          <article class="project gradient-border">
+          <article class="project gradient-border" data-cat="Agentic AI">
             <div class="project-img"><img src="../images/ed2e66f8a.jpg" alt="iX Consulting Platform" loading="lazy" decoding="async" width="900" height="900"></div>
             <div class="project-body">
               <div class="project-meta"><span class="cat">Agentic AI</span><span class="idx">002</span></div>
-              <h3>iX Consulting Platform</h3>
+              <h3><a href="https://alemzhan-a.github.io/ixlab_website/projects/ix-consulting-platform.html" target="_top">iX Consulting Platform</a></h3>
               <span class="subtitle">Multi-Agent Orchestration · Autonomous Business Intelligence</span>
               
               <p class="desc">A simulated consulting firm where AI agents assume professional roles — autonomously advising, analyzing datasets, and delivering strategic recommendations. Explores how multi-agent system architectures can replicate and transcend real-world business consulting workflows.</p>
@@ -60,11 +68,11 @@
             </div>
           </article>
 
-          <article class="project gradient-border">
+          <article class="project gradient-border" data-cat="Robotics &amp; IoT">
             <div class="project-img"><img src="../images/bc4896577.jpg" alt="Apex — Autonomous Search Unit" loading="lazy" decoding="async" width="900" height="900"></div>
             <div class="project-body">
               <div class="project-meta"><span class="cat">Robotics &amp; IoT</span><span class="idx">003</span></div>
-              <h3>Apex — Autonomous Search Unit</h3>
+              <h3><a href="https://alemzhan-a.github.io/ixlab_website/projects/apex-autonomous-search-unit.html" target="_top">Apex — Autonomous Search Unit</a></h3>
               <span class="subtitle">Quadruped Autonomy · Emergency Navigation Systems</span>
               
               <p class="desc">An autonomous robotic intelligence system architected for search and emergency response scenarios. Capable of navigating complex, unstructured terrains in real-time — designed as the frontline synthetic first-responder that operates where humans cannot.</p>
@@ -77,11 +85,11 @@
             </div>
           </article>
 
-          <article class="project gradient-border">
+          <article class="project gradient-border" data-cat="Robotics &amp; IoT">
             <div class="project-img"><img src="../images/6864c05aa.jpg" alt="Neural Play — HRI Gaming System" loading="lazy" decoding="async" width="900" height="900"></div>
             <div class="project-body">
               <div class="project-meta"><span class="cat">Robotics &amp; IoT</span><span class="idx">004</span></div>
-              <h3>Neural Play — HRI Gaming System</h3>
+              <h3><a href="https://alemzhan-a.github.io/ixlab_website/projects/neural-play-hri-gaming-system.html" target="_top">Neural Play — HRI Gaming System</a></h3>
               <span class="subtitle">Human-Robot Interaction · Real-Time Vision Intelligence</span>
               
               <p class="desc">The frontier of human-robot interaction through the language of play. An AI-powered board game platform where a Niryo Ned 2 robotic arm perceives the game state via real-time computer vision and executes precision moves through vacuum-actuated end-effectors — competing with and against human players.</p>
@@ -94,11 +102,11 @@
             </div>
           </article>
 
-          <article class="project gradient-border">
+          <article class="project gradient-border" data-cat="Robotics &amp; IoT">
             <div class="project-img"><img src="../images/3671905f0.jpg" alt="BB2 — Spatial Intelligence Platform" loading="lazy" decoding="async" width="900" height="900"></div>
             <div class="project-body">
               <div class="project-meta"><span class="cat">Robotics &amp; IoT</span><span class="idx">005</span></div>
-              <h3>BB2 — Spatial Intelligence Platform</h3>
+              <h3><a href="https://alemzhan-a.github.io/ixlab_website/projects/bb2-spatial-intelligence-platform.html" target="_top">BB2 — Spatial Intelligence Platform</a></h3>
               <span class="subtitle">LiDAR Mapping · Real-Time Spatial Awareness</span>
               
               <p class="desc">A next-generation smart vehicle platform engineered for intelligent navigation and interactive engagement in uncontrolled real-world environments. Equipped with LiDAR sensor arrays and depth vision systems, BB2 constructs live spatial maps and navigates autonomously with precision.</p>
@@ -111,11 +119,11 @@
             </div>
           </article>
 
-          <article class="project gradient-border">
+          <article class="project gradient-border" data-cat="Immersive VR">
             <div class="project-img"><img src="../images/5ef65326a.jpg" alt="Immersive Spatial Art" loading="lazy" decoding="async" width="900" height="900"></div>
             <div class="project-body">
               <div class="project-meta"><span class="cat">Immersive VR</span><span class="idx">006</span></div>
-              <h3>Immersive Spatial Art</h3>
+              <h3><a href="https://alemzhan-a.github.io/ixlab_website/projects/immersive-spatial-art.html" target="_top">Immersive Spatial Art</a></h3>
               <span class="subtitle">Virtual Reality · Generative Aesthetics · Spatial Storytelling</span>
               
               <p class="desc">A multi-layered immersive ecosystem that dissolves the boundary between physical and digital creativity. Students architect VR environments from scratch, paint in three-dimensional space, and transmute their creations into generative visuals, AI-powered music, and emergent art — exploring the full spectrum of human-digital co-creation.</p>

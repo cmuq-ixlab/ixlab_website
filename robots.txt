@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alemzhan-a.github.io/ixlab_website/sitemap.xml
