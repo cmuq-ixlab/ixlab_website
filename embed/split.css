@@ -10,3 +10,11 @@ section.block { padding: 3.5rem 0 !important; }
 .hero canvas, .hero .noise, .glow, .custom-cursor, .custom-cursor-ring { display: none !important; }
 .shimmer-text { animation: none; background: linear-gradient(90deg,#1a1a1a,#c41230 55%,#1a1a1a); background-size: 100% auto; -webkit-background-clip: text; background-clip: text; }
 .section-head { margin-bottom: 2.5rem; }
+
+/* Narrow screens inside a Google Sites block: the box keeps a fixed aspect
+   ratio, so trim further and let the page scroll if it still overflows. */
+@media (max-width: 700px) {
+  .hero > .container { padding-top: 1.5rem !important; }
+  .hero-logo img { width: 150px; }
+  section.block { padding: 2.5rem 0 !important; }
+}
