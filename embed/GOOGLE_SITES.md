@@ -125,32 +125,32 @@ Transform
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/step-4.html" style="width:100%;height:160px;border:0;display:block" loading="lazy" title="iXLab — Transform"></iframe>
 ```
 
-### Technology domains — 4 blocks, two rows of two or four across
+### Technology domains — 4 blocks
 
-Height: **320px** each.
+Height: **550px** each (they now list their projects).
 
 Digital Human
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-1.html" style="width:100%;height:320px;border:0;display:block" loading="lazy" title="iXLab — Digital Human"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-1.html" style="width:100%;height:550px;border:0;display:block" loading="lazy" title="iXLab — Digital Human"></iframe>
 ```
 
 Synergistic Intelligence
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-2.html" style="width:100%;height:320px;border:0;display:block" loading="lazy" title="iXLab — Synergistic Intelligence"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-2.html" style="width:100%;height:550px;border:0;display:block" loading="lazy" title="iXLab — Synergistic Intelligence"></iframe>
 ```
 
 Robo Ventures
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-3.html" style="width:100%;height:320px;border:0;display:block" loading="lazy" title="iXLab — Robo Ventures"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-3.html" style="width:100%;height:550px;border:0;display:block" loading="lazy" title="iXLab — Robo Ventures"></iframe>
 ```
 
 Immersive Intelligence
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-4.html" style="width:100%;height:320px;border:0;display:block" loading="lazy" title="iXLab — Immersive Intelligence"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/focus-4.html" style="width:100%;height:550px;border:0;display:block" loading="lazy" title="iXLab — Immersive Intelligence"></iframe>
 ```
 
 ### Students in action — 4 blocks
