@@ -22,5 +22,11 @@ Open `index.html` directly, or serve the folder:
 - `images/` — project images + favicon
 
 ## Google Sites
-- Whole site in one box: embed `https://alemzhan-a.github.io/ixlab_website/` (embed mode activates automatically inside an iframe).
-- One block per section, so the Google Sites page scrolls natively: see `embed/GOOGLE_SITES.md`.
+
+Three ways to publish it, in `embed/GOOGLE_SITES.md`:
+
+1. One embed of the whole site. Embed mode turns on automatically inside an iframe.
+2. Six section blocks. Simple, but each scrolls internally on a phone.
+3. Twenty-two card blocks. No internal scrolling on any device, because a single card is
+   about the same width in a 3-across desktop row as it is on a phone, so the block's fixed
+   aspect ratio holds.

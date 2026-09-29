@@ -1,0 +1,20 @@
+/* One card per Google Sites block.
+   A block is roughly 430px wide in a 3-across desktop row and 390px on a
+   phone, so the card's height barely changes and the block's fixed aspect
+   ratio fits on both. No internal scrolling. */
+html, body { background: transparent; }
+body { margin: 0; overflow-x: hidden; }
+
+.reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+.custom-cursor, .custom-cursor-ring { display: none !important; }
+
+/* hover lift would clip inside a tight block */
+.project:hover { transform: none; }
+
+/* the block is narrow on every device, so keep the spec list everywhere:
+   identical content means identical height */
+.project .specs { display: flex !important; }
+
+.steps.one { margin-top: 0; grid-template-columns: 1fr; border: 0; background: none; gap: 0; }
+.steps.one > div { border: 1px solid var(--line); border-radius: var(--r); }
+.mission { margin-top: 0; }

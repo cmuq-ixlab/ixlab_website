@@ -1,0 +1,22 @@
+project-1	Digital Ambassadors
+project-2	iX Consulting Platform
+project-3	Apex, Autonomous Search Unit
+project-4	Neural Play, HRI Gaming
+project-5	BB2, Spatial Intelligence
+project-6	Immersive Spatial Art
+focus-1	Digital Human
+focus-2	Synergistic Intelligence
+focus-3	Robo Ventures
+focus-4	Immersive Intelligence
+student-1	Explore
+student-2	Build
+student-3	Collaborate
+student-4	Transform
+team-core	Core team
+team-assistants	Lab assistants
+step-1	How we work, Explore
+step-2	How we work, Build
+step-3	How we work, Collaborate
+step-4	How we work, Transform
+mission	Mission
+contact-card	Contact
