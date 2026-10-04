@@ -24,10 +24,10 @@ These scroll internally on a phone. Never add `scrolling="no"`.
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:640px;border:0;display:block" loading="lazy" title="iX Lab — Hero"></iframe>
 ```
 
-**About, mission, how we work, team** — 1800px
+**About, mission, how we work, team** — 1810px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1800px;border:0;display:block" loading="lazy" title="iX Lab — About, mission, how we work, team"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1810px;border:0;display:block" loading="lazy" title="iX Lab — About, mission, how we work, team"></iframe>
 ```
 
 **Focus areas** — 1040px
@@ -42,10 +42,10 @@ These scroll internally on a phone. Never add `scrolling="no"`.
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/projects.html" style="width:100%;height:2170px;border:0;display:block" loading="lazy" title="iX Lab — Projects"></iframe>
 ```
 
-**Contact** — 680px
+**Contact** — 630px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/contact.html" style="width:100%;height:680px;border:0;display:block" loading="lazy" title="iX Lab — Contact"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/contact.html" style="width:100%;height:630px;border:0;display:block" loading="lazy" title="iX Lab — Contact"></iframe>
 ```
 
 ---

@@ -92,7 +92,7 @@ section.block > .bg { position: absolute; inset: 0; }
 section.block > .container { position: relative; z-index: 1; }
 
 .section-head { margin-bottom: 2.5rem; }
-.section-head .cols { display: grid; gap: 1.25rem; align-items: end; }
+.section-head .cols { display: grid; gap: 1.25rem; align-items: start; }
 .section-head h2 {
   font-weight: 700;
   font-size: clamp(2.1rem, 4vw, 3.4rem);
@@ -100,9 +100,10 @@ section.block > .container { position: relative; z-index: 1; }
   letter-spacing: -.03em;
   max-width: 26ch;
 }
-.section-head p { color: var(--muted); font-size: 1.0625rem; line-height: 1.65; max-width: 52ch; }
+.section-head p { color: var(--muted); font-size: 1.0625rem; line-height: 1.65; max-width: 72ch; }
+@media (min-width: 768px) { .section-head p { padding-top: .45rem; } }
 .section-head p strong { color: var(--ink); font-weight: 500; }
-@media (min-width: 768px) { .section-head .cols { grid-template-columns: 1.1fr 1fr; gap: 4rem; } }
+@media (min-width: 768px) { .section-head .cols { grid-template-columns: 1fr 1.35fr; gap: 3.5rem; } }
 
 /* ── Motion ────────────────────────────────── */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
@@ -280,7 +281,7 @@ section.block > .container { position: relative; z-index: 1; }
 .assist-grid span { font-size: .95rem; color: var(--ink-2); }
 
 .steps {
-  margin: 0 0 1.25rem;
+  margin: 0 0 3rem;
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px;
   background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden;
 }
@@ -616,5 +617,7 @@ body.detail { background: #fff; }
 
 .hero h1 .word { color: var(--red); }
 
-.contact-logo { height: 52px; width: auto; margin-bottom: 1rem; }
-@media (max-width: 700px) { .contact-logo { height: 42px; } }
+.contact-brand { display: flex; align-items: center; gap: .9rem; margin-bottom: 1.1rem; }
+.contact-brand h3 { margin: 0; }
+.contact-logo { height: 46px; width: auto; flex-shrink: 0; }
+@media (max-width: 700px) { .contact-logo { height: 38px; } }
