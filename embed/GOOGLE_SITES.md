@@ -18,16 +18,16 @@ same width in a 3-across desktop row as it is on a phone.
 Insert → Embed → Embed code, paste, Insert, then drag the block to the listed height.
 These scroll internally on a phone. Never add `scrolling="no"`.
 
-**Hero** — 770px
+**Hero** — 640px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:770px;border:0;display:block" loading="lazy" title="iX Lab — Hero"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:640px;border:0;display:block" loading="lazy" title="iX Lab — Hero"></iframe>
 ```
 
-**About / Team** — 1040px
+**About / Team** — 1370px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1040px;border:0;display:block" loading="lazy" title="iX Lab — About / Team"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1370px;border:0;display:block" loading="lazy" title="iX Lab — About / Team"></iframe>
 ```
 
 **Focus Areas** — 1040px
@@ -36,10 +36,10 @@ These scroll internally on a phone. Never add `scrolling="no"`.
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/focus.html" style="width:100%;height:1040px;border:0;display:block" loading="lazy" title="iX Lab — Focus Areas"></iframe>
 ```
 
-**Students in Action** — 1440px
+**Students in Action** — 1470px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1440px;border:0;display:block" loading="lazy" title="iX Lab — Students in Action"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/students.html" style="width:100%;height:1470px;border:0;display:block" loading="lazy" title="iX Lab — Students in Action"></iframe>
 ```
 
 **Projects** — 2170px
@@ -188,20 +188,20 @@ Transform
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/step-4.html" style="width:100%;height:155px;border:0;display:block" loading="lazy" title="iX Lab — Transform"></iframe>
 ```
 
-### Team — 2 blocks
+### Team — 4 blocks
 
 Height: **430px** each.
 
 Core team
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/team-core.html" style="width:100%;height:430px;border:0;display:block" loading="lazy" title="iX Lab — Core team"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/team-1.html" style="width:100%;height:430px;border:0;display:block" loading="lazy" title="iX Lab — Core team"></iframe>
 ```
 
 Lab assistants
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/team-assistants.html" style="width:100%;height:430px;border:0;display:block" loading="lazy" title="iX Lab — Lab assistants"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/team-2.html" style="width:100%;height:430px;border:0;display:block" loading="lazy" title="iX Lab — Lab assistants"></iframe>
 ```
 
 ### Mission — 1 block
