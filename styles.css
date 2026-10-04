@@ -401,7 +401,7 @@ section.block > .container { position: relative; z-index: 1; }
 
 .project-grid { display: grid; gap: 1.25rem; }
 @media (min-width: 768px) { .project-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1200px) { .project-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 980px) { .project-grid { grid-template-columns: repeat(3, 1fr); } }
 
 .project {
   position: relative; display: flex; flex-direction: column;
@@ -615,3 +615,6 @@ body.detail { background: #fff; }
 }
 
 .hero h1 .word { color: var(--red); }
+
+.contact-logo { height: 52px; width: auto; margin-bottom: 1rem; }
+@media (max-width: 700px) { .contact-logo { height: 42px; } }

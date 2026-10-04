@@ -42,10 +42,10 @@ These scroll internally on a phone. Never add `scrolling="no"`.
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/projects.html" style="width:100%;height:2170px;border:0;display:block" loading="lazy" title="iX Lab — Projects"></iframe>
 ```
 
-**Contact** — 640px
+**Contact** — 680px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/contact.html" style="width:100%;height:640px;border:0;display:block" loading="lazy" title="iX Lab — Contact"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/contact.html" style="width:100%;height:680px;border:0;display:block" loading="lazy" title="iX Lab — Contact"></iframe>
 ```
 
 ---
@@ -194,12 +194,12 @@ Immersive Spatial Art
 
 ### Contact — 1 block
 
-Height: **420px** each.
+Height: **460px** each.
 
 Contact
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/contact-card.html" style="width:100%;height:420px;border:0;display:block" loading="lazy" title="iX Lab — Contact"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/card/contact-card.html" style="width:100%;height:460px;border:0;display:block" loading="lazy" title="iX Lab — Contact"></iframe>
 ```
 
 ---
