@@ -18,16 +18,16 @@ same width in a 3-across desktop row as it is on a phone.
 Insert → Embed → Embed code, paste, Insert, then drag the block to the listed height.
 These scroll internally on a phone. Never add `scrolling="no"`.
 
-**Hero** — 640px
+**Hero** — 790px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:640px;border:0;display:block" loading="lazy" title="iX Lab — Hero"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:790px;border:0;display:block" loading="lazy" title="iX Lab — Hero"></iframe>
 ```
 
-**About, mission, how we work, team** — 1810px
+**About, mission, how we work, team** — 1850px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1810px;border:0;display:block" loading="lazy" title="iX Lab — About, mission, how we work, team"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1850px;border:0;display:block" loading="lazy" title="iX Lab — About, mission, how we work, team"></iframe>
 ```
 
 **Focus areas** — 1040px

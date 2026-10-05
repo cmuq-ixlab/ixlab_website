@@ -285,12 +285,13 @@ section.block > .container { position: relative; z-index: 1; }
   display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px;
   background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden;
 }
-.steps > div { position: relative; padding: 1.5rem; background: #fff; }
+.steps > div { position: relative; padding: 2rem 1.75rem; background: #fff; }
 .steps > div::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--red); transform: scaleY(0); transform-origin: top; transition: transform .35s var(--ease); }
 .steps > div:hover::before { transform: scaleY(1); }
-.steps .num { font-family: var(--mono); font-size: .8rem; color: var(--red); margin-bottom: 1.5rem; }
-.steps .t { font-weight: 700; font-size: 1.2rem; letter-spacing: -.02em; margin-bottom: .4rem; }
-.steps p { color: var(--muted); font-size: .9rem; line-height: 1.55; }
+.steps .num { font-weight: 700; font-size: 2.4rem; line-height: 1; letter-spacing: -.04em; color: rgba(196, 18, 48, .22); margin-bottom: 1.1rem; transition: color .3s; }
+.steps > div:hover .num { color: rgba(196, 18, 48, .5); }
+.steps .t { font-weight: 700; font-size: 1.65rem; letter-spacing: -.035em; line-height: 1.1; margin-bottom: .55rem; }
+.steps p { color: var(--muted); font-size: .95rem; line-height: 1.6; }
 @media (min-width: 768px) { .steps { grid-template-columns: repeat(4, 1fr); } }
 
 /* ── Focus ─────────────────────────────────── */
@@ -490,9 +491,9 @@ html.embed .reveal { transition-duration: .4s; }
   .assist-grid > div { padding: .3rem 0; }
   .assist-grid span { font-size: .85rem; }
 
-  .steps > div { padding: 1rem; }
-  .steps .num { margin-bottom: .75rem; }
-  .steps .t { font-size: 1.05rem; }
+  .steps > div { padding: 1.35rem 1.1rem; }
+  .steps .num { font-size: 1.9rem; margin-bottom: .75rem; }
+  .steps .t { font-size: 1.3rem; }
   .steps p { font-size: .82rem; line-height: 1.45; }
 
   .domain { padding: 1.5rem 1.25rem; }
@@ -621,3 +622,7 @@ body.detail { background: #fff; }
 .contact-brand h3 { margin: 0; }
 .contact-logo { height: 46px; width: auto; flex-shrink: 0; }
 @media (max-width: 700px) { .contact-logo { height: 38px; } }
+
+/* Lab mascot, sitting above the contact heading */
+.otter { width: 150px; height: auto; margin-bottom: 1.25rem; }
+@media (max-width: 700px) { .otter { width: 112px; margin-bottom: 1rem; } }
