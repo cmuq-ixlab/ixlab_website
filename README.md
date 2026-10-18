@@ -36,3 +36,17 @@ Three ways to publish it, in `embed/GOOGLE_SITES.md`:
 1. One embed of the whole site. Embed mode turns on automatically inside an iframe.
 2. Six section blocks. Simple, but each scrolls internally on a phone.
 3. Twenty-two card blocks. No internal scrolling on any device.
+
+## Mobile
+
+Audited at 320, 390 and 430px with no horizontal overflow at any width.
+
+- Hero figures sit three across rather than stacking into three tall tiles.
+- Name lists (assistants, faculty, alumni) drop to one column below 560px, so
+  no name breaks mid-word.
+- Project spec tables are shown on phones. They used to be hidden, which meant
+  mobile visitors saw less than desktop ones.
+- Hover-only effects are switched off under `hover: none`, so a card does not
+  stay stuck in its hover state after a tap.
+- Tap targets padded to a comfortable size, and the iOS tap highlight is tinted
+  to the brand red instead of the default blue block.
