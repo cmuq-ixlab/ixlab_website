@@ -39,7 +39,8 @@ Three ways to publish it, in `embed/GOOGLE_SITES.md`:
 
 ## Mobile
 
-Audited at 320, 390 and 430px with no horizontal overflow at any width.
+Audited at 320, 360, 390 and 430px, on the page and every embed, with no
+horizontal overflow at any width. Large displays scale up from 1500px.
 
 - Hero figures sit three across rather than stacking into three tall tiles.
 - Name lists (assistants, faculty, alumni) drop to one column below 560px, so

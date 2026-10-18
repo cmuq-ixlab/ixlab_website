@@ -24,10 +24,10 @@ These scroll internally on a phone. Never add `scrolling="no"`.
 <iframe src="https://alemzhan-a.github.io/ixlab_website/embed/hero.html" style="width:100%;height:790px;border:0;display:block" loading="lazy" title="iX Lab — Hero"></iframe>
 ```
 
-**About, mission, how we work, team** — 1850px
+**About, mission, how we work, team** — 2470px
 
 ```html
-<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:1850px;border:0;display:block" loading="lazy" title="iX Lab — About, mission, how we work, team"></iframe>
+<iframe src="https://alemzhan-a.github.io/ixlab_website/embed/about.html" style="width:100%;height:2470px;border:0;display:block" loading="lazy" title="iX Lab — About, mission, how we work, team"></iframe>
 ```
 
 **Focus areas** — 1040px

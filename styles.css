@@ -624,3 +624,52 @@ a, button { -webkit-tap-highlight-color: rgba(196, 18, 48, .12); }
   .section-head h2 { font-size: 1.6rem; }
   .domain .sub, .project .subtitle { font-size: .78rem; }
 }
+
+/* Team: a count beside a group name, and sub-groups inside one card */
+.label .count { font-family: var(--mono); font-size: .72rem; color: var(--faint); margin-left: -.25rem; }
+.subhead {
+  font-family: var(--mono); font-size: .68rem; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--faint);
+  margin: 0 0 .5rem; padding-top: .25rem;
+}
+.card .assist-grid + .subhead { margin-top: 1.35rem; }
+@media (min-width: 768px) { .card-wide { grid-column: 1 / -1; } }
+
+/* ─────────────────────────────────────────────
+   Large displays
+   The layout capped out around 1216px, which left a 1340px screen
+   looking mostly empty. Widen the measure and scale the type with it.
+───────────────────────────────────────────── */
+@media (min-width: 1500px) {
+  .container { max-width: 86rem; padding: 0 4rem; }
+  section.block { padding: 7rem 0; }
+  .hero > .container { padding-top: 10rem; padding-bottom: 8rem; }
+  .hero h1 { font-size: clamp(9rem, 11vw, 16rem); }
+  .hero-tagline { font-size: 1.75rem; }
+  .hero-sub { font-size: 1.35rem; max-width: 52rem; }
+  .hero .btn { padding: 1.35rem 2.9rem; font-size: .95rem; }
+  .stats { max-width: 64rem; }
+  .stats > div { padding: 2rem 1.5rem; }
+  .stats .val { font-size: 2.7rem; }
+  .stats .lbl { font-size: 12px; }
+  .section-head h2 { font-size: 3.9rem; }
+  .section-head p { font-size: 1.18rem; }
+  .domain { padding: 2.6rem 2.4rem; }
+  .domain h3 { font-size: 1.85rem; }
+  .domain-body p { font-size: 1.08rem; }
+  .steps > div { padding: 2.4rem 2rem; }
+  .steps .num { font-size: 2.8rem; }
+  .steps .t { font-size: 1.85rem; }
+  .steps p { font-size: 1.02rem; }
+  .card { padding: 2.4rem; }
+  .project h3 { font-size: 1.45rem; }
+  .project .desc { font-size: .98rem; }
+  .mission blockquote { font-size: 2.3rem; }
+  .contact h2 { font-size: 4.6rem; }
+}
+
+@media (min-width: 2000px) {
+  .container { max-width: 96rem; }
+  .hero h1 { font-size: 17rem; }
+  .stats { max-width: 72rem; }
+}
