@@ -1,0 +1,25 @@
+<!-- Paste into a Google Sites "Embed code" block. Set N to the card name (project-1, focus-2, step-3, mission, contact-card...). For the hero, set N="hero" and change B to .../embed/ instead of .../embed/card/. The card shrinks to fit its block, never scrolls inside, and lets the page scroll past it. -->
+<style>html,body{margin:0;height:100%;overflow:hidden!important;overscroll-behavior:auto!important;background:transparent}#ixclip{position:fixed;top:0;left:0;right:0;bottom:0;overflow:hidden}#ixfit{display:flow-root;transform-origin:0 0}</style>
+<div id="ixclip"><div id="ixfit"></div></div>
+<script>
+(async()=>{
+const B="https://cmuq-ixlab.github.io/ixlab_website/embed/card/",N="__NAME__",w=document.getElementById("ixfit");
+const d=new DOMParser().parseFromString(await(await fetch(B+N+".html")).text(),"text/html");
+const bs=d.createElement("base");bs.href=B;d.head.prepend(bs);
+d.querySelectorAll("[src]").forEach(e=>e.setAttribute("src",e.src));d.querySelectorAll("[href]").forEach(e=>e.setAttribute("href",e.href));
+d.querySelectorAll('link[rel="stylesheet"],style').forEach(e=>document.head.appendChild(document.importNode(e,true)));
+w.innerHTML=d.body.innerHTML;
+let c=w;const chain=[];while(c.children.length==1){c=c.firstElementChild;chain.push(c)}
+function fit(){
+ const b=getComputedStyle(document.body),av=innerHeight-parseFloat(b.paddingTop)-parseFloat(b.paddingBottom)-1;
+ w.style.transform="";w.style.height="";chain.forEach(e=>{e.style.height="";e.style.minHeight=""});
+ const need=s=>{w.style.width=100/s+"%";return w.scrollHeight*s};
+ let s=1;if(need(1)>av){let lo=.3,hi=1;for(let i=0;i<14;i++){const m=(lo+hi)/2;need(m)<=av?lo=m:hi=m}s=lo}
+ w.style.width=100/s+"%";w.style.transform="scale("+s+")";w.style.height=av/s+"px";
+ chain.forEach((e,i)=>{e.style.boxSizing="border-box";if(i<chain.length-1)e.style.height="100%";else e.style.minHeight="100%"});
+ document.body.dataset.scale=s.toFixed(3);
+}
+fit();addEventListener("resize",fit);if(document.fonts)document.fonts.ready.then(fit);
+w.querySelectorAll("img").forEach(i=>i.addEventListener("load",fit));addEventListener("load",fit);
+})();
+</script>
